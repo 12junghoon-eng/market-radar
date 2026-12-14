@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>증시 & 섹터 레이더 · 시간별 추이 & 모의투자</title>
+  <title>증시 & 섹터 레이더 · 자동 모멘텀 & 모의투자</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -89,7 +89,6 @@
       gap: 8px;
     }
 
-    /* 매크로 카드 */
     .macro-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
@@ -132,7 +131,7 @@
     .down { color: var(--down); background: var(--down-bg); }
     .neutral { color: var(--text-muted); background: rgba(148, 163, 184, 0.15); }
 
-    /* 시간별 장중 추이 차트 박스 */
+    /* 시간별 장중 추이 차트 */
     .chart-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -150,11 +149,7 @@
     }
 
     .chart-metric-btns { display: flex; flex-wrap: wrap; gap: 6px; }
-
-    .chart-stat-summary {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-    }
+    .chart-stat-summary { font-size: 0.84rem; color: var(--text-muted); }
 
     .svg-wrap {
       width: 100%;
@@ -240,6 +235,29 @@
     .detail-block { margin-bottom: 12px; }
     .detail-block h4 { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 4px; }
     .detail-block p { font-size: 0.9rem; }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .news-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.83rem;
+    }
+    .news-item a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 600;
+      display: block;
+    }
+    .news-item a:hover { color: var(--accent); text-decoration: underline; }
+    .news-pub { font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+
     .pill-group { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
     .pill {
       font-size: 0.8rem;
@@ -461,9 +479,9 @@
   <div class="container">
     <header>
       <div>
-        <h1>📈 증시 & 섹터 레이더 · 시간별 추이 & 모의투자</h1>
+        <h1>📈 증시 & 섹터 레이더 · 자동 모멘텀 & 모의투자</h1>
         <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 4px;">
-          1시간 단위 장중 흐름 기록 & GitHub 저장소(trades.json) 동기화
+          고정 섹터 바구니 자동 점수 산출 · 시간별 추이 · GitHub 동기화 모의투자
         </p>
       </div>
       <div class="header-badges">
@@ -494,7 +512,7 @@
     </div>
 
     <!-- 3. 추천 섹터 -->
-    <div class="section-title">🔥 모멘텀 섹터 & 밸류체인</div>
+    <div class="section-title">🔥 관심 섹터 바구니 & 실시간 모멘텀 순위</div>
     <div class="filter-bar">
       <div class="filter-group" id="marketFilters">
         <span>시장:</span>
@@ -551,8 +569,8 @@
 
         <div class="memo-row">
           <div class="form-field">
-            <label for="tradeMemo">📝 매매 근거 메모 (미입력 시 연관 섹터의 핵심 뉴스가 자동 기록됩니다)</label>
-            <input type="text" id="tradeMemo" class="form-control" placeholder="예: 장중 눌림목 확인 후 분할 매수" />
+            <label for="tradeMemo">📝 매매 근거 메모 (미입력 시 연관 섹터의 최신 뉴스·수익률 요약이 자동 기록됩니다)</label>
+            <input type="text" id="tradeMemo" class="form-control" placeholder="예: 섹터 모멘텀 1위 확인 후 분할 매수" />
           </div>
         </div>
 
@@ -804,8 +822,15 @@
         return allNames.includes(baseName) || (quote.sector && sec.name.includes(quote.sector.split("·")[0]));
       }) || sectorData.find(s => s.id === selectedSectorId) || sectorData[0];
 
-      if (!matchedSector) return { sectorName: quote.sector || "일반", summary: "기록된 섹터 뉴스 없음", catalyst: "" };
-      return { sectorName: matchedSector.name, summary: matchedSector.summary, catalyst: matchedSector.catalyst };
+      if (!matchedSector) {
+        return { sectorName: quote.sector || "일반", summary: "기록된 섹터 뉴스 없음", catalyst: "", headlines: [] };
+      }
+      return {
+        sectorName: matchedSector.name,
+        summary: matchedSector.summary,
+        catalyst: matchedSector.catalyst,
+        headlines: matchedSector.news || []
+      };
     }
 
     async function initAll() {
@@ -848,7 +873,6 @@
       `).join("");
     }
 
-    /* ================= 시간대별 SVG 라인 차트 ================= */
     function renderIntradayChart() {
       const wrap = document.getElementById("intradayChartWrap");
       const statEl = document.getElementById("chartStatSummary");
@@ -862,7 +886,7 @@
         return;
       }
 
-      const recent = validPoints.slice(-36); // 최근 36개 포인트 표시
+      const recent = validPoints.slice(-36);
       const vals = recent.map(d => d[selectedChartMetric]);
       const minV = Math.min(...vals);
       const maxV = Math.max(...vals);
@@ -936,17 +960,17 @@
       }
       if (!filtered.some(s => s.id === selectedSectorId)) selectedSectorId = filtered[0].id;
 
-      listEl.innerHTML = filtered.map(s => {
+      listEl.innerHTML = filtered.map((s, idx) => {
         const badges = s.markets.map(m => m === "kr" ? "🇰🇷 한국" : "🇺🇸 미국").join(" · ");
         return `
           <div class="sector-card ${s.id === selectedSectorId ? "selected" : ""}" data-id="${s.id}">
             <div class="sector-header">
-              <div class="sector-name">${s.name}</div>
+              <div class="sector-name">${idx + 1}위. ${s.name}</div>
               <span class="tag">${badges}</span>
             </div>
             <p style="font-size: 0.86rem; color: var(--text-muted);">${s.summary}</p>
             <div class="momentum-row">
-              <span style="font-size:0.78rem; color:var(--text-muted);">모멘텀</span>
+              <span style="font-size:0.78rem; color:var(--text-muted);">실시간 모멘텀</span>
               <div class="bar-track"><div class="bar-fill" style="width:${s.score}%;"></div></div>
               <span class="momentum-score">${s.score}점</span>
             </div>
@@ -963,9 +987,24 @@
 
       const cur = filtered.find(s => s.id === selectedSectorId);
       if (cur) {
+        const newsHtml = (cur.news && cur.news.length > 0) ? `
+          <div class="detail-block">
+            <h4>📰 최신 관련 뉴스 헤드라인</h4>
+            <div class="news-list">
+              ${cur.news.map(n => `
+                <div class="news-item">
+                  ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer">${n.title} ↗</a>` : `<span>${n.title}</span>`}
+                  <div class="news-pub">${n.publisher || ""}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        ` : "";
+
         document.getElementById("detailPanel").innerHTML = `
           <h3>${cur.name}</h3>
-          <div class="detail-block"><h4>핵심 상승 모멘텀</h4><p>${cur.catalyst}</p></div>
+          <div class="detail-block"><h4>실시간 바스켓 수익률 & 모멘텀</h4><p>${cur.catalyst}</p></div>
+          ${newsHtml}
           <div class="detail-block">
             <h4>대표 ETF</h4>
             <div class="pill-group">
@@ -1051,6 +1090,7 @@
         sectorName: newsInfo.sectorName,
         newsSummary: newsInfo.summary,
         newsCatalyst: newsInfo.catalyst,
+        headlines: newsInfo.headlines,
         memo: userMemo || newsInfo.summary
       };
 
@@ -1101,6 +1141,12 @@
       const nativeStr = s.market === "US" && s.nativePrice ? `$${s.nativePrice} (${fmtKRW(item.price)})` : fmtKRW(item.price);
       const pctStr = typeof s.changePct === "number" ? `${s.changePct > 0 ? "+" : ""}${s.changePct}%` : "-";
 
+      const headlineHtml = (s.headlines && s.headlines.length > 0)
+        ? `<ul style="margin:6px 0 0 16px; color:var(--text-muted); font-size:0.81rem;">
+            ${s.headlines.map(h => `<li>${h.url ? `<a href="${h.url}" target="_blank" style="color:#7dd3fc;">${h.title}</a>` : h.title}</li>`).join("")}
+           </ul>`
+        : "";
+
       document.getElementById("modalTitle").textContent = `${item.name} · ${item.side} 당시 스냅샷`;
       document.getElementById("modalBody").innerHTML = `
         <div class="snap-grid">
@@ -1122,9 +1168,9 @@
           </div>
         </div>
         <div class="snap-news">
-          <strong>📰 당시 연관 섹터 및 핵심 뉴스 (${s.sectorName || "-"})</strong>
+          <strong>📰 당시 연관 섹터 지표 및 뉴스 (${s.sectorName || "-"})</strong>
           <p style="margin-bottom:6px; font-weight:600; color:var(--text);">${s.newsSummary || "기록된 뉴스 없음"}</p>
-          ${s.newsCatalyst ? `<p style="color:var(--text-muted); font-size:0.82rem;">${s.newsCatalyst}</p>` : ""}
+          ${headlineHtml}
         </div>
         <div class="snap-news" style="border-color: rgba(56, 189, 248, 0.35);">
           <strong>✍️ 나의 매매 메모</strong>
@@ -1250,7 +1296,6 @@
       ` : `<p style="color:var(--text-muted); padding:12px 4px;">아직 매매 일지가 없습니다.</p>`;
     }
 
-    /* 이벤트 바인딩 */
     document.querySelectorAll("#chartMetricBtns .filter-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll("#chartMetricBtns .filter-btn").forEach(b => b.classList.remove("active"));
