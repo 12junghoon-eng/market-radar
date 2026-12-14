@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>증시 & 섹터 레이더 · 모의투자 대시보드</title>
+  <title>증시 & 섹터 레이더 · 모의투자 복기 대시보드</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -18,7 +18,6 @@
       --up-bg: rgba(248, 113, 113, 0.15);
       --down: #60a5fa;
       --down-bg: rgba(96, 165, 250, 0.15);
-      --green: #4ade80;
       --radius: 14px;
     }
 
@@ -200,7 +199,7 @@
       margin-top: 12px;
     }
 
-    /* ================= 모의투자 섹션 스타일 ================= */
+    /* ================= 모의투자 섹션 ================= */
     .paper-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -224,19 +223,28 @@
     .wallet-card .w-label { font-size: 0.82rem; color: var(--text-muted); }
     .wallet-card .w-val { font-size: 1.25rem; font-weight: 700; margin-top: 4px; }
 
-    .trade-form {
-      display: grid;
-      grid-template-columns: 2fr 1.2fr 1fr auto auto;
-      gap: 10px;
-      align-items: end;
+    .trade-panel {
       background: var(--bg);
       padding: 16px;
       border-radius: 12px;
       border: 1px solid var(--border);
       margin-bottom: 20px;
     }
+
+    .trade-form {
+      display: grid;
+      grid-template-columns: 2fr 1.2fr 0.9fr auto auto;
+      gap: 10px;
+      align-items: end;
+    }
     @media (max-width: 820px) {
       .trade-form { grid-template-columns: 1fr; }
+    }
+
+    .memo-row {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: 1fr;
     }
 
     .form-field label {
@@ -254,7 +262,7 @@
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 9px 12px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
     .btn {
@@ -268,11 +276,39 @@
     }
     .btn-buy { background: #ef4444; color: #fff; }
     .btn-sell { background: #3b82f6; color: #fff; }
-    .btn-sub { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); font-size: 0.82rem; padding: 7px 12px; }
+    .btn-sub {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      padding: 6px 11px;
+    }
+    .btn-snap {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
     .btn:hover { opacity: 0.92; }
 
+    .snapshot-preview {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
     .table-wrap { overflow-x: auto; margin-top: 10px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
     th, td {
       padding: 10px 12px;
       text-align: left;
@@ -295,6 +331,66 @@
     }
     .tab-btn.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
 
+    /* 상세 스냅샷 모달 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.75);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .modal-header h3 { font-size: 1.08rem; color: var(--accent); }
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .snap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .snap-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .snap-item .s-k { font-size: 0.76rem; color: var(--text-muted); }
+    .snap-item .s-v { font-size: 0.94rem; font-weight: 700; margin-top: 2px; }
+    .snap-news {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.87rem;
+      margin-bottom: 10px;
+    }
+    .snap-news strong { display: block; color: var(--text-muted); font-size: 0.78rem; margin-bottom: 4px; }
+
     footer { margin-top: 28px; text-align: center; font-size: 0.82rem; color: var(--text-muted); }
   </style>
 </head>
@@ -302,9 +398,9 @@
   <div class="container">
     <header>
       <div>
-        <h1>📈 증시 & 섹터 레이더 · 모의투자</h1>
+        <h1>📈 증시 & 섹터 레이더 · 모의투자 복기</h1>
         <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">
-          GitHub Actions 자동 시세 갱신 & 로컬 브라우저 모의투자 기록장
+          매매 순간의 주가·환율·지수·관련 뉴스까지 함께 기록하는 모의투자 보드
         </p>
       </div>
       <span class="badge-date" id="updatedAtBadge">데이터 불러오는 중...</span>
@@ -339,7 +435,7 @@
 
     <!-- 3. 가상 매수 / 매도 & 기록장 -->
     <div class="section-title">
-      <span>💼 가상 매수 / 매도 모의투자 & 매매 일지</span>
+      <span>💼 가상 매수 / 매도 모의투자 & 시장 스냅샷 일지</span>
       <div style="display: flex; gap: 6px; flex-wrap: wrap;">
         <button class="btn btn-sub" id="exportBtn">📥 기록 JSON 백업</button>
         <label class="btn btn-sub" style="cursor:pointer;">
@@ -350,32 +446,42 @@
     </div>
 
     <div class="paper-box">
-      <!-- 계좌 요약 카드 -->
       <div class="wallet-grid" id="walletGrid"></div>
 
-      <!-- 주문 입력 폼 -->
-      <div class="trade-form">
-        <div class="form-field">
-          <label for="stockSelect">종목 / ETF 선택 (최신 시세 기준)</label>
-          <select id="stockSelect" class="form-control"></select>
+      <div class="trade-panel">
+        <div class="trade-form">
+          <div class="form-field">
+            <label for="stockSelect">종목 / ETF 선택 (최신 시세 기준)</label>
+            <select id="stockSelect" class="form-control"></select>
+          </div>
+          <div class="form-field">
+            <label for="orderPrice">체결 단가 (원화 환산)</label>
+            <input type="number" id="orderPrice" class="form-control" min="1" step="1" />
+          </div>
+          <div class="form-field">
+            <label for="orderQty">주문 수량 (주)</label>
+            <input type="number" id="orderQty" class="form-control" min="1" value="1" />
+          </div>
+          <button class="btn btn-buy" id="buyBtn">가상 매수</button>
+          <button class="btn btn-sell" id="sellBtn">가상 매도</button>
         </div>
-        <div class="form-field">
-          <label for="orderPrice">체결 단가 (원화 환산, 수정 가능)</label>
-          <input type="number" id="orderPrice" class="form-control" min="1" step="1" />
-        </div>
-        <div class="form-field">
-          <label for="orderQty">주문 수량 (주)</label>
-          <input type="number" id="orderQty" class="form-control" min="1" value="1" />
-        </div>
-        <button class="btn btn-buy" id="buyBtn">가상 매수</button>
-        <button class="btn btn-sell" id="sellBtn">가상 매도</button>
-      </div>
-      <p id="orderPreview" style="font-size:0.84rem; color:var(--text-muted); margin:-10px 0 18px 4px;"></p>
 
-      <!-- 보유 종목 / 매매 일지 탭 -->
+        <div class="memo-row">
+          <div class="form-field">
+            <label for="tradeMemo">📝 매매 근거 메모 (선택 — 입력하지 않으면 선택된 섹터의 핵심 뉴스 요약이 자동 기록됩니다)</label>
+            <input type="text" id="tradeMemo" class="form-control" placeholder="예: 브로드컴 호실적 + 환율 1,325원 안정권 진입 보고 분할 매수" />
+          </div>
+        </div>
+
+        <div class="snapshot-preview">
+          <span id="orderPreview">예상 주문 총액: 0원</span>
+          <span id="snapshotContextBadge">함께 기록될 지표: 원/달러 1,325.00원</span>
+        </div>
+      </div>
+
       <div class="sub-tabs">
         <button class="tab-btn active" data-tab="holdings">📊 현재 보유 종목</button>
-        <button class="tab-btn" data-tab="history">📝 매매 일지 (거래 내역)</button>
+        <button class="tab-btn" data-tab="history">📝 매매 일지 (당시 주가·환율·뉴스 기록)</button>
       </div>
 
       <div id="holdingsTab" class="table-wrap"></div>
@@ -387,9 +493,20 @@
     </footer>
   </div>
 
+  <!-- 거래 시점 스냅샷 상세 모달 -->
+  <div class="modal-backdrop" id="snapModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">거래 시점 시장 스냅샷</h3>
+        <button class="modal-close" id="modalCloseBtn">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
   <script>
-    const STORAGE_KEY = "market_radar_paper_v1";
-    const DEFAULT_INITIAL_CASH = 10000000; // 초기 가상 시드머니 1,000만 원
+    const STORAGE_KEY = "market_radar_paper_v2";
+    const DEFAULT_INITIAL_CASH = 10000000;
 
     let updatedAt = "";
     let usdKrw = 1325.0;
@@ -400,7 +517,6 @@
     let selectedStyle = "all";
     let selectedSectorId = null;
 
-    // fallback 시세 (data.json에 quotes가 아직 없을 경우 대비)
     const FALLBACK_QUOTES = [
       { id: "000660.KS", name: "SK하이닉스", market: "KR", sector: "AI 반도체·HBM", nativePrice: 215000, krwPrice: 215000, changePct: 3.1 },
       { id: "005930.KS", name: "삼성전자", market: "KR", sector: "AI 반도체·NPU", nativePrice: 68500, krwPrice: 68500, changePct: 1.8 },
@@ -414,14 +530,14 @@
 
     function loadAccount() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("market_radar_paper_v1");
         if (raw) return JSON.parse(raw);
       } catch (e) {}
       return {
         initialCash: DEFAULT_INITIAL_CASH,
         cash: DEFAULT_INITIAL_CASH,
-        holdings: {}, // { [id]: { id, name, qty, avgPrice } }
-        history: []   // [{ time, side, id, name, price, qty, total, pnl }]
+        holdings: {},
+        history: []
       };
     }
 
@@ -430,6 +546,29 @@
     }
 
     const fmtKRW = (n) => `${Math.round(n).toLocaleString("ko-KR")}원`;
+
+    function getMacroVal(labelKeyword) {
+      const found = macroData.find(m => m.label.includes(labelKeyword));
+      return found ? `${found.value} (${found.change})` : "-";
+    }
+
+    // 종목에 연관된 섹터 뉴스 찾기 (없으면 현재 선택된 섹터 뉴스 사용)
+    function findRelatedNews(quote) {
+      const matchedSector = sectorData.find(sec => {
+        const allNames = [...(sec.stocksKr || []), ...(sec.stocksUs || []), ...(sec.etfKr || []), ...(sec.etfUs || [])].join(" ");
+        const baseName = quote.name.split(" ")[0];
+        return allNames.includes(baseName) || (quote.sector && sec.name.includes(quote.sector.split("·")[0]));
+      }) || sectorData.find(s => s.id === selectedSectorId) || sectorData[0];
+
+      if (!matchedSector) {
+        return { sectorName: quote.sector || "일반", summary: "기록된 섹터 뉴스 없음", catalyst: "" };
+      }
+      return {
+        sectorName: matchedSector.name,
+        summary: matchedSector.summary,
+        catalyst: matchedSector.catalyst
+      };
+    }
 
     async function initData() {
       try {
@@ -532,7 +671,6 @@
       }
     }
 
-    /* ================= 모의투자 로직 ================= */
     function populateStockSelect() {
       const sel = document.getElementById("stockSelect");
       sel.innerHTML = quotesData.map(q => {
@@ -553,12 +691,19 @@
     }
 
     function updateOrderPreview() {
+      const id = document.getElementById("stockSelect").value;
+      const q = quotesData.find(item => item.id === id);
       const price = Number(document.getElementById("orderPrice").value) || 0;
       const qty = Number(document.getElementById("orderQty").value) || 0;
       const total = price * qty;
       const acc = loadAccount();
+
       document.getElementById("orderPreview").textContent =
         `예상 주문 총액: ${fmtKRW(total)} | 주문 가능 예수금: ${fmtKRW(acc.cash)}`;
+
+      const nativeTxt = (q && q.market === "US") ? ` · 현지주가 $${q.nativePrice}` : "";
+      document.getElementById("snapshotContextBadge").textContent =
+        `자동 기록 스냅샷: 환율 ${usdKrw.toLocaleString("ko-KR")}원${nativeTxt} · 기준시각 ${updatedAt}`;
     }
 
     function executeTrade(side) {
@@ -566,6 +711,7 @@
       const q = quotesData.find(item => item.id === id);
       const price = Math.round(Number(document.getElementById("orderPrice").value) || 0);
       const qty = Math.floor(Number(document.getElementById("orderQty").value) || 0);
+      const userMemo = document.getElementById("tradeMemo").value.trim();
 
       if (!q || price <= 0 || qty <= 0) {
         alert("종목, 가격, 수량을 올바르게 입력해 주세요.");
@@ -575,6 +721,24 @@
       const acc = loadAccount();
       const total = price * qty;
       const now = new Date().toLocaleString("ko-KR", { hour12: false });
+      const newsInfo = findRelatedNews(q);
+
+      // 매매 시점 시장 스냅샷 생성
+      const snapshot = {
+        dataUpdatedAt: updatedAt,
+        market: q.market,
+        nativePrice: q.nativePrice,
+        changePct: q.changePct,
+        usdKrw: usdKrw,
+        kospi: getMacroVal("KOSPI"),
+        nasdaq: getMacroVal("NASDAQ"),
+        us10y: getMacroVal("미국채"),
+        wti: getMacroVal("WTI"),
+        sectorName: newsInfo.sectorName,
+        newsSummary: newsInfo.summary,
+        newsCatalyst: newsInfo.catalyst,
+        memo: userMemo || newsInfo.summary
+      };
 
       if (side === "BUY") {
         if (acc.cash < total) {
@@ -586,7 +750,7 @@
         const newQty = prev.qty + qty;
         const newAvg = ((prev.qty * prev.avgPrice) + total) / newQty;
         acc.holdings[id] = { id, name: q.name, qty: newQty, avgPrice: newAvg };
-        acc.history.unshift({ time: now, side: "매수", id, name: q.name, price, qty, total, pnl: null });
+        acc.history.unshift({ time: now, side: "매수", id, name: q.name, price, qty, total, pnl: null, snapshot });
       } else {
         const prev = acc.holdings[id];
         if (!prev || prev.qty < qty) {
@@ -598,18 +762,60 @@
         prev.qty -= qty;
         if (prev.qty === 0) delete acc.holdings[id];
         else acc.holdings[id] = prev;
-        acc.history.unshift({ time: now, side: "매도", id, name: q.name, price, qty, total, pnl: realizedPnl });
+        acc.history.unshift({ time: now, side: "매도", id, name: q.name, price, qty, total, pnl: realizedPnl, snapshot });
       }
 
+      document.getElementById("tradeMemo").value = "";
       saveAccount(acc);
       renderPaperTrading();
       updateOrderPreview();
     }
 
+    function openSnapshotModal(index) {
+      const acc = loadAccount();
+      const item = acc.history[index];
+      if (!item) return;
+
+      const s = item.snapshot || {};
+      const nativeStr = s.market === "US" && s.nativePrice ? `$${s.nativePrice} (원화 ${fmtKRW(item.price)})` : fmtKRW(item.price);
+      const pctStr = typeof s.changePct === "number" ? `${s.changePct > 0 ? "+" : ""}${s.changePct}%` : "-";
+
+      document.getElementById("modalTitle").textContent = `${item.name} · ${item.side} 당시 시장 스냅샷`;
+      document.getElementById("modalBody").innerHTML = `
+        <div class="snap-grid">
+          <div class="snap-item">
+            <div class="s-k">체결 시각 (시세 기준)</div>
+            <div class="s-v" style="font-size:0.84rem;">${item.time}<br><span style="color:var(--text-muted);font-weight:400;">(${s.dataUpdatedAt || "-"})</span></div>
+          </div>
+          <div class="snap-item">
+            <div class="s-k">체결 단가 / 당일 등락</div>
+            <div class="s-v">${nativeStr} <span style="color:var(--accent);">(${pctStr})</span></div>
+          </div>
+          <div class="snap-item">
+            <div class="s-k">당시 원/달러 환율</div>
+            <div class="s-v">${s.usdKrw ? `${Number(s.usdKrw).toLocaleString("ko-KR")}원` : "-"}</div>
+          </div>
+          <div class="snap-item">
+            <div class="s-k">당시 주요 지수</div>
+            <div class="s-v" style="font-size:0.83rem;">KOSPI: ${s.kospi || "-"}<br>NASDAQ: ${s.nasdaq || "-"}</div>
+          </div>
+        </div>
+        <div class="snap-news">
+          <strong>📰 당시 연관 섹터 및 핵심 뉴스 (${s.sectorName || "-"})</strong>
+          <p style="margin-bottom:6px; font-weight:600; color:var(--text);">${s.newsSummary || "기록된 뉴스 없음"}</p>
+          ${s.newsCatalyst ? `<p style="color:var(--text-muted); font-size:0.83rem;">${s.newsCatalyst}</p>` : ""}
+        </div>
+        <div class="snap-news" style="border-color: rgba(56, 189, 248, 0.35);">
+          <strong>✍️ 나의 매매 메모</strong>
+          <p style="color:#bae6fd;">${s.memo || "-"}</p>
+        </div>
+      `;
+      document.getElementById("snapModal").style.display = "flex";
+    }
+
     function renderPaperTrading() {
       const acc = loadAccount();
       let stockEvalTotal = 0;
-      let stockCostTotal = 0;
 
       const holdingRows = Object.values(acc.holdings).map(h => {
         const q = quotesData.find(item => item.id === h.id);
@@ -620,7 +826,6 @@
         const pnlPct = cost > 0 ? (pnl / cost) * 100 : 0;
 
         stockEvalTotal += evalAmt;
-        stockCostTotal += cost;
 
         const cls = pnl > 0 ? "up" : (pnl < 0 ? "down" : "neutral");
         const sign = pnl > 0 ? "+" : "";
@@ -687,27 +892,35 @@
               <th>종목명</th>
               <th class="num">체결단가</th>
               <th class="num">수량</th>
-              <th class="num">총 거래금액</th>
+              <th class="num">당시 환율</th>
+              <th>당시 핵심 뉴스 / 메모</th>
               <th class="num">실현손익</th>
+              <th>기록</th>
             </tr>
           </thead>
           <tbody>
-            ${acc.history.map(item => {
+            ${acc.history.map((item, idx) => {
               const badgeCls = item.side === "매수" ? "up" : "down";
+              const s = item.snapshot || {};
+              const fxText = s.usdKrw ? `${Number(s.usdKrw).toLocaleString("ko-KR")}원` : "-";
+              const nativeSub = (s.market === "US" && s.nativePrice) ? ` ($${s.nativePrice})` : "";
+              const memoShort = (s.memo || s.newsSummary || "-");
               let pnlText = "-";
               if (item.pnl !== null) {
-                const s = item.pnl > 0 ? "+" : "";
-                pnlText = `${s}${fmtKRW(item.pnl)}`;
+                const pSign = item.pnl > 0 ? "+" : "";
+                pnlText = `${pSign}${fmtKRW(item.pnl)}`;
               }
               return `
                 <tr>
                   <td style="color:var(--text-muted);">${item.time}</td>
                   <td><span class="macro-change ${badgeCls}" style="margin:0;">${item.side}</span></td>
                   <td><strong>${item.name}</strong></td>
-                  <td class="num">${fmtKRW(item.price)}</td>
+                  <td class="num">${fmtKRW(item.price)}${nativeSub}</td>
                   <td class="num">${item.qty}주</td>
-                  <td class="num">${fmtKRW(item.total)}</td>
+                  <td class="num">${fxText}</td>
+                  <td style="max-width:240px; overflow:hidden; text-overflow:ellipsis;" title="${memoShort}">${memoShort}</td>
                   <td class="num">${pnlText}</td>
+                  <td><button class="btn-snap" onclick="openSnapshotModal(${idx})">스냅샷 보기</button></td>
                 </tr>
               `;
             }).join("")}
@@ -751,6 +964,13 @@
     document.getElementById("buyBtn").addEventListener("click", () => executeTrade("BUY"));
     document.getElementById("sellBtn").addEventListener("click", () => executeTrade("SELL"));
 
+    document.getElementById("modalCloseBtn").addEventListener("click", () => {
+      document.getElementById("snapModal").style.display = "none";
+    });
+    document.getElementById("snapModal").addEventListener("click", (e) => {
+      if (e.target.id === "snapModal") document.getElementById("snapModal").style.display = "none";
+    });
+
     document.getElementById("resetBtn").addEventListener("click", () => {
       const input = prompt("초기화할 가상 시드머니(원)를 입력하세요:", "10000000");
       if (input === null) return;
@@ -765,7 +985,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `paper-trading-log-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `paper-trading-snapshot-${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
     });
@@ -781,7 +1001,7 @@
             saveAccount(parsed);
             renderPaperTrading();
             updateOrderPreview();
-            alert("매매 기록을 성공적으로 복원했습니다.");
+            alert("매매 및 시장 스냅샷 기록을 복원했습니다.");
           } else {
             alert("올바른 백업 파일 형식이 아닙니다.");
           }
