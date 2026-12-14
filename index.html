@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>증시 & 섹터 레이더 · 자동 모멘텀 & 모의투자</title>
+  <title>증시 & 섹터 레이더 · 쿵쿵 vs 동동 모의투자</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -19,6 +19,7 @@
       --down: #60a5fa;
       --down-bg: rgba(96, 165, 250, 0.15);
       --green: #4ade80;
+      --gold: #fbbf24;
       --radius: 14px;
     }
 
@@ -89,6 +90,7 @@
       gap: 8px;
     }
 
+    /* 매크로 카드 */
     .macro-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
@@ -236,12 +238,7 @@
     .detail-block h4 { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 4px; }
     .detail-block p { font-size: 0.9rem; }
 
-    .news-list {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 6px;
-    }
+    .news-list { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
     .news-item {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -249,12 +246,7 @@
       padding: 8px 10px;
       font-size: 0.83rem;
     }
-    .news-item a {
-      color: #e2e8f0;
-      text-decoration: none;
-      font-weight: 600;
-      display: block;
-    }
+    .news-item a { color: #e2e8f0; text-decoration: none; font-weight: 600; display: block; }
     .news-item a:hover { color: var(--accent); text-decoration: underline; }
     .news-pub { font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
 
@@ -276,6 +268,83 @@
       font-size: 0.86rem;
       color: #fde68a;
       margin-top: 10px;
+    }
+
+    /* ================= 멀티 유저 프로필 & 대결 보드 ================= */
+    .user-switcher-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+
+    .user-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .user-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .user-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+    }
+
+    .battle-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 640px) { .battle-grid { grid-template-columns: 1fr; } }
+
+    .battle-card {
+      background: linear-gradient(145deg, var(--surface-alt), #1e293b);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      cursor: pointer;
+      position: relative;
+    }
+    .battle-card.active-user { border-color: var(--accent); }
+    .battle-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .battle-name { font-size: 1rem; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+    .rank-badge {
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      background: rgba(251, 191, 36, 0.18);
+      color: var(--gold);
+    }
+    .battle-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
     }
 
     /* 모의투자 섹션 */
@@ -479,9 +548,9 @@
   <div class="container">
     <header>
       <div>
-        <h1>📈 증시 & 섹터 레이더 · 자동 모멘텀 & 모의투자</h1>
+        <h1>📈 증시 & 섹터 레이더 · 쿵쿵 vs 동동</h1>
         <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 4px;">
-          고정 섹터 바구니 자동 점수 산출 · 시간별 추이 · GitHub 동기화 모의투자
+          고정 섹터 바구니 자동 점수 · 시간별 추이 · 2인 모의투자 대결
         </p>
       </div>
       <div class="header-badges">
@@ -534,17 +603,32 @@
       <div class="detail-panel" id="detailPanel"></div>
     </div>
 
-    <!-- 4. 가상 매수 / 매도 & 기록장 -->
+    <!-- 4. 쿵쿵 vs 동동 모의투자 & 기록장 -->
     <div class="section-title">
-      <span>💼 가상 매수 / 매도 & 시장 스냅샷 일지</span>
+      <span>💼 가상 매수 / 매도 & 수익률 대결 (쿵쿵 vs 동동)</span>
       <div style="display: flex; gap: 6px; flex-wrap: wrap;">
         <button class="btn btn-sub" id="refreshTradesBtn">🔄 최신화</button>
         <button class="btn btn-sub" id="exportBtn">📥 JSON 백업</button>
-        <button class="btn btn-sub" id="resetBtn">🗑️ 계좌 초기화</button>
+        <button class="btn btn-sub" id="resetBtn">🗑️ 현재 유저 초기화</button>
       </div>
     </div>
 
     <div class="paper-box">
+      <!-- 사용자 전환 바 -->
+      <div class="user-switcher-bar">
+        <div class="user-pills" id="userSwitcher">
+          <button class="user-btn active" data-user="쿵쿵">👤 A: 쿵쿵</button>
+          <button class="user-btn" data-user="동동">👤 B: 동동</button>
+        </div>
+        <span id="activeUserLabel" style="font-size:0.84rem; color:var(--accent); font-weight:600;">
+          현재 접속 계좌: 쿵쿵
+        </span>
+      </div>
+
+      <!-- 실시간 수익률 대결 비교 카드 -->
+      <div class="battle-grid" id="battleGrid"></div>
+
+      <!-- 현재 선택된 유저의 계좌 상세 -->
       <div class="wallet-grid" id="walletGrid"></div>
 
       <div class="trade-panel">
@@ -581,8 +665,8 @@
       </div>
 
       <div class="sub-tabs">
-        <button class="tab-btn active" data-tab="holdings">📊 현재 보유 종목</button>
-        <button class="tab-btn" data-tab="history">📝 매매 일지 (당시 주가·환율·뉴스)</button>
+        <button class="tab-btn active" data-tab="holdings" id="tabHoldingsLabel">📊 쿵쿵 보유 종목</button>
+        <button class="tab-btn" data-tab="history" id="tabHistoryLabel">📝 쿵쿵 매매 일지</button>
       </div>
 
       <div id="holdingsTab" class="table-wrap"></div>
@@ -602,7 +686,7 @@
         <button class="modal-close" id="ghModalClose">&times;</button>
       </div>
       <p class="gh-help">
-        아래 정보를 한 번 입력하면 매수·매도 시 저장소의 <strong>trades.json</strong> 파일에 직접 커밋되어 PC와 모바일이 똑같이 동기화됩니다.
+        아래 정보를 한 번 입력하면 쿵쿵·동동 두 계좌의 매매 기록이 저장소의 <strong>trades.json</strong>에 실시간으로 커밋됩니다.
       </p>
       <div class="gh-field">
         <label style="display:block;font-size:0.8rem;color:var(--text-muted);margin-bottom:4px;">GitHub 소유자 (Username)</label>
@@ -640,7 +724,9 @@
 
   <script>
     const GH_CONFIG_KEY = "market_radar_gh_cfg_v1";
-    const LOCAL_BACKUP_KEY = "market_radar_paper_cache_v1";
+    const LOCAL_BACKUP_KEY = "market_radar_multi_cache_v1";
+    const ACTIVE_USER_KEY = "market_radar_active_user_v1";
+    const USER_LIST = ["쿵쿵", "동동"];
     const DEFAULT_INITIAL_CASH = 10000000;
 
     let updatedAt = "";
@@ -654,11 +740,21 @@
     let selectedStyle = "all";
     let selectedSectorId = null;
 
-    let currentAccount = {
-      initialCash: DEFAULT_INITIAL_CASH,
-      cash: DEFAULT_INITIAL_CASH,
+    let activeUser = localStorage.getItem(ACTIVE_USER_KEY) || "쿵쿵";
+    if (!USER_LIST.includes(activeUser)) activeUser = "쿵쿵";
+
+    const createEmptyAccount = (seed = DEFAULT_INITIAL_CASH) => ({
+      initialCash: seed,
+      cash: seed,
       holdings: {},
       history: []
+    });
+
+    let multiStore = {
+      users: {
+        "쿵쿵": createEmptyAccount(),
+        "동동": createEmptyAccount()
+      }
     };
     let currentTradesSha = null;
     let isSyncing = false;
@@ -669,6 +765,41 @@
       { id: "AVGO", name: "브로드컴 (AVGO)", market: "US", sector: "AI 반도체·ASIC", nativePrice: 218.5, krwPrice: 289513, changePct: 8.72 },
       { id: "MU", name: "마이크론 (MU)", market: "US", sector: "AI 메모리·HBM", nativePrice: 112.4, krwPrice: 148930, changePct: 6.62 }
     ];
+
+    // 기존 단일 계좌 JSON이 들어오면 자동으로 '쿵쿵' 계좌로 승계
+    function normalizeMultiStore(raw) {
+      if (!raw || typeof raw !== "object") {
+        return { users: { "쿵쿵": createEmptyAccount(), "동동": createEmptyAccount() } };
+      }
+      if (raw.users && typeof raw.users === "object") {
+        const res = { users: {} };
+        USER_LIST.forEach(u => {
+          res.users[u] = raw.users[u] ? {
+            initialCash: raw.users[u].initialCash ?? DEFAULT_INITIAL_CASH,
+            cash: raw.users[u].cash ?? DEFAULT_INITIAL_CASH,
+            holdings: raw.users[u].holdings || {},
+            history: Array.isArray(raw.users[u].history) ? raw.users[u].history : []
+          } : createEmptyAccount();
+        });
+        return res;
+      }
+      // 단일 포맷 마이그레이션
+      return {
+        users: {
+          "쿵쿵": {
+            initialCash: raw.initialCash ?? DEFAULT_INITIAL_CASH,
+            cash: raw.cash ?? DEFAULT_INITIAL_CASH,
+            holdings: raw.holdings || {},
+            history: Array.isArray(raw.history) ? raw.history : []
+          },
+          "동동": createEmptyAccount()
+        }
+      };
+    }
+
+    function getActiveAccount() {
+      return multiStore.users[activeUser];
+    }
 
     function inferRepoFromHost() {
       const host = window.location.hostname;
@@ -730,8 +861,8 @@
         if (res.ok) {
           const data = await res.json();
           currentTradesSha = data.sha;
-          currentAccount = JSON.parse(base64ToUtf8(data.content));
-          localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(currentAccount));
+          multiStore = normalizeMultiStore(JSON.parse(base64ToUtf8(data.content)));
+          localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(multiStore));
           return;
         } else if (res.status === 404) {
           currentTradesSha = null;
@@ -740,11 +871,11 @@
       }
       const res = await fetch(`./trades.json?t=${Date.now()}`);
       if (res.ok) {
-        currentAccount = await res.json();
-        localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(currentAccount));
+        multiStore = normalizeMultiStore(await res.json());
+        localStorage.setItem(LOCAL_BACKUP_KEY, JSON.stringify(multiStore));
       } else {
         const cached = localStorage.getItem(LOCAL_BACKUP_KEY);
-        if (cached) currentAccount = JSON.parse(cached);
+        if (cached) multiStore = normalizeMultiStore(JSON.parse(cached));
       }
     }
 
@@ -768,7 +899,7 @@
         }
 
         const putUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/trades.json`;
-        const contentStr = JSON.stringify(currentAccount, null, 2);
+        const contentStr = JSON.stringify(multiStore, null, 2);
         const body = { message: commitMessage, content: utf8ToBase64(contentStr), branch: cfg.branch };
         if (currentTradesSha) body.sha = currentTradesSha;
 
@@ -859,6 +990,7 @@
       populateStockSelect();
 
       try { await fetchTradesFromGit(); } catch (e) {}
+      syncUserUI();
       renderPaperTrading();
       updateOrderPreview();
     }
@@ -1043,6 +1175,7 @@
     }
 
     function updateOrderPreview() {
+      const acc = getActiveAccount();
       const id = document.getElementById("stockSelect").value;
       const q = quotesData.find(item => item.id === id);
       const price = Number(document.getElementById("orderPrice").value) || 0;
@@ -1050,11 +1183,29 @@
       const total = price * qty;
 
       document.getElementById("orderPreview").textContent =
-        `예상 주문 총액: ${fmtKRW(total)} | 예수금: ${fmtKRW(currentAccount.cash)}`;
+        `[${activeUser}] 예상 주문 총액: ${fmtKRW(total)} | 주문 가능 예수금: ${fmtKRW(acc.cash)}`;
 
       const nativeTxt = (q && q.market === "US") ? ` · 현지 $${q.nativePrice}` : "";
       document.getElementById("snapshotContextBadge").textContent =
         `스냅샷: 환율 ${usdKrw.toLocaleString("ko-KR")}원${nativeTxt} (${updatedAt})`;
+    }
+
+    function syncUserUI() {
+      document.querySelectorAll("#userSwitcher .user-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.user === activeUser);
+      });
+      document.getElementById("activeUserLabel").textContent = `현재 선택 계좌: ${activeUser}`;
+      document.getElementById("tabHoldingsLabel").textContent = `📊 ${activeUser} 보유 종목`;
+      document.getElementById("tabHistoryLabel").textContent = `📝 ${activeUser} 매매 일지`;
+    }
+
+    function switchUser(userName) {
+      if (!USER_LIST.includes(userName)) return;
+      activeUser = userName;
+      localStorage.setItem(ACTIVE_USER_KEY, activeUser);
+      syncUserUI();
+      renderPaperTrading();
+      updateOrderPreview();
     }
 
     async function executeTrade(side) {
@@ -1070,9 +1221,11 @@
         return;
       }
 
+      // 상대방(동동/쿵쿵)의 최신 거래가 덮어써지지 않도록 먼저 원격 trades.json 동기화
       try { await fetchTradesFromGit(); } catch (e) {}
 
-      const acc = JSON.parse(JSON.stringify(currentAccount));
+      const storeClone = JSON.parse(JSON.stringify(multiStore));
+      const acc = storeClone.users[activeUser];
       const total = price * qty;
       const now = new Date().toLocaleString("ko-KR", { hour12: false });
       const newsInfo = findRelatedNews(q);
@@ -1096,7 +1249,7 @@
 
       if (side === "BUY") {
         if (acc.cash < total) {
-          alert(`예수금이 부족합니다. (필요: ${fmtKRW(total)} / 보유: ${fmtKRW(acc.cash)})`);
+          alert(`[${activeUser}] 예수금이 부족합니다. (필요: ${fmtKRW(total)} / 보유: ${fmtKRW(acc.cash)})`);
           return;
         }
         acc.cash -= total;
@@ -1108,7 +1261,7 @@
       } else {
         const prev = acc.holdings[id];
         if (!prev || prev.qty < qty) {
-          alert(`보유 수량이 부족합니다. (현재 보유: ${prev ? prev.qty : 0}주)`);
+          alert(`[${activeUser}] 보유 수량이 부족합니다. (현재 보유: ${prev ? prev.qty : 0}주)`);
           return;
         }
         const realizedPnl = (price - prev.avgPrice) * qty;
@@ -1119,22 +1272,23 @@
         acc.history.unshift({ time: now, side: "매도", id, name: q.name, price, qty, total, pnl: realizedPnl, snapshot });
       }
 
-      const prevBackup = currentAccount;
-      currentAccount = acc;
+      const backupStore = multiStore;
+      multiStore = storeClone;
       const labelSide = side === "BUY" ? "매수" : "매도";
-      const ok = await pushTradesToGit(`trade: ${labelSide} ${q.name} ${qty}주`);
+      const ok = await pushTradesToGit(`trade(${activeUser}): ${labelSide} ${q.name} ${qty}주`);
 
       if (ok) {
         document.getElementById("tradeMemo").value = "";
         renderPaperTrading();
         updateOrderPreview();
       } else {
-        currentAccount = prevBackup;
+        multiStore = backupStore;
       }
     }
 
     function openSnapshotModal(index) {
-      const item = currentAccount.history[index];
+      const acc = getActiveAccount();
+      const item = acc.history[index];
       if (!item) return;
 
       const s = item.snapshot || {};
@@ -1147,7 +1301,7 @@
            </ul>`
         : "";
 
-      document.getElementById("modalTitle").textContent = `${item.name} · ${item.side} 당시 스냅샷`;
+      document.getElementById("modalTitle").textContent = `[${activeUser}] ${item.name} · ${item.side} 당시 스냅샷`;
       document.getElementById("modalBody").innerHTML = `
         <div class="snap-grid">
           <div class="snap-item">
@@ -1173,16 +1327,63 @@
           ${headlineHtml}
         </div>
         <div class="snap-news" style="border-color: rgba(56, 189, 248, 0.35);">
-          <strong>✍️ 나의 매매 메모</strong>
+          <strong>✍️ ${activeUser}의 매매 메모</strong>
           <p style="color:#bae6fd;">${s.memo || "-"}</p>
         </div>
       `;
       document.getElementById("snapModal").style.display = "flex";
     }
 
+    function calcUserStats(userObj) {
+      let stockEval = 0;
+      const hList = Object.values(userObj.holdings || {});
+      hList.forEach(h => {
+        const q = quotesData.find(item => item.id === h.id);
+        const curPrice = q ? q.krwPrice : h.avgPrice;
+        stockEval += curPrice * h.qty;
+      });
+      const totalAsset = userObj.cash + stockEval;
+      const totalPnl = totalAsset - userObj.initialCash;
+      const returnPct = userObj.initialCash > 0 ? (totalPnl / userObj.initialCash) * 100 : 0;
+      return { stockEval, totalAsset, totalPnl, returnPct, holdingCount: hList.length };
+    }
+
     function renderPaperTrading() {
-      const acc = currentAccount;
-      let stockEvalTotal = 0;
+      // 1) 쿵쿵 vs 동동 수익률 대결 카드 렌더링
+      const statsList = USER_LIST.map(u => ({
+        name: u,
+        label: u === "쿵쿵" ? "A: 쿵쿵" : "B: 동동",
+        ...calcUserStats(multiStore.users[u])
+      })).sort((a, b) => b.returnPct - a.returnPct);
+
+      document.getElementById("battleGrid").innerHTML = statsList.map((st, idx) => {
+        const isFirst = idx === 0 && statsList[0].returnPct !== statsList[1].returnPct;
+        const badgeText = isFirst ? "👑 1위 리드 중" : (statsList[0].returnPct === statsList[1].returnPct ? "🤝 동률" : "2위 추격 중");
+        const sign = st.totalPnl > 0 ? "+" : "";
+        const color = st.totalPnl > 0 ? "var(--up)" : (st.totalPnl < 0 ? "var(--down)" : "var(--text)");
+        return `
+          <div class="battle-card ${st.name === activeUser ? "active-user" : ""}" onclick="switchUser('${st.name}')">
+            <div class="battle-top">
+              <div class="battle-name">👤 ${st.label} ${st.name === activeUser ? '<span style="font-size:0.74rem;color:var(--accent);">(선택됨)</span>' : ""}</div>
+              <span class="rank-badge">${badgeText}</span>
+            </div>
+            <div class="battle-stats">
+              <div>
+                <div style="font-size:0.76rem;color:var(--text-muted);">총 평가자산</div>
+                <div style="font-size:1.12rem;font-weight:700;">${fmtKRW(st.totalAsset)}</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:0.76rem;color:var(--text-muted);">누적 수익률 (보유 ${st.holdingCount}종목)</div>
+                <div style="font-size:1.05rem;font-weight:700;color:${color};">${sign}${st.returnPct.toFixed(2)}% (${sign}${fmtKRW(st.totalPnl)})</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // 2) 현재 선택된 유저 상세 계좌 렌더링
+      const acc = getActiveAccount();
+      const myStats = calcUserStats(acc);
 
       const holdingRows = Object.values(acc.holdings || {}).map(h => {
         const q = quotesData.find(item => item.id === h.id);
@@ -1191,8 +1392,6 @@
         const evalAmt = curPrice * h.qty;
         const pnl = evalAmt - cost;
         const pnlPct = cost > 0 ? (pnl / cost) * 100 : 0;
-
-        stockEvalTotal += evalAmt;
 
         const cls = pnl > 0 ? "up" : (pnl < 0 ? "down" : "neutral");
         const sign = pnl > 0 ? "+" : "";
@@ -1209,27 +1408,24 @@
         `;
       });
 
-      const totalAsset = acc.cash + stockEvalTotal;
-      const totalPnl = totalAsset - acc.initialCash;
-      const totalReturnPct = acc.initialCash > 0 ? (totalPnl / acc.initialCash) * 100 : 0;
-      const totalCls = totalPnl > 0 ? "var(--up)" : (totalPnl < 0 ? "var(--down)" : "var(--text)");
-      const sign = totalPnl > 0 ? "+" : "";
+      const totalCls = myStats.totalPnl > 0 ? "var(--up)" : (myStats.totalPnl < 0 ? "var(--down)" : "var(--text)");
+      const sign = myStats.totalPnl > 0 ? "+" : "";
 
       document.getElementById("walletGrid").innerHTML = `
         <div class="wallet-card">
-          <div class="w-label">총 평가자산 (시드 ${fmtKRW(acc.initialCash)})</div>
-          <div class="w-val">${fmtKRW(totalAsset)}</div>
+          <div class="w-label">[${activeUser}] 총 평가자산 (시드 ${fmtKRW(acc.initialCash)})</div>
+          <div class="w-val">${fmtKRW(myStats.totalAsset)}</div>
         </div>
         <div class="wallet-card">
-          <div class="w-label">총 누적 손익 (수익률)</div>
-          <div class="w-val" style="color:${totalCls};">${sign}${fmtKRW(totalPnl)} (${sign}${totalReturnPct.toFixed(2)}%)</div>
+          <div class="w-label">[${activeUser}] 누적 손익 (수익률)</div>
+          <div class="w-val" style="color:${totalCls};">${sign}${fmtKRW(myStats.totalPnl)} (${sign}${myStats.returnPct.toFixed(2)}%)</div>
         </div>
         <div class="wallet-card">
-          <div class="w-label">주식 평가금액</div>
-          <div class="w-val">${fmtKRW(stockEvalTotal)}</div>
+          <div class="w-label">[${activeUser}] 주식 평가금액</div>
+          <div class="w-val">${fmtKRW(myStats.stockEval)}</div>
         </div>
         <div class="wallet-card">
-          <div class="w-label">주문 가능 예수금</div>
+          <div class="w-label">[${activeUser}] 주문 가능 예수금</div>
           <div class="w-val" style="color:var(--accent);">${fmtKRW(acc.cash)}</div>
         </div>
       `;
@@ -1248,7 +1444,7 @@
           </thead>
           <tbody>${holdingRows.join("")}</tbody>
         </table>
-      ` : `<p style="color:var(--text-muted); padding:12px 4px;">현재 보유 중인 가상 종목이 없습니다.</p>`;
+      ` : `<p style="color:var(--text-muted); padding:12px 4px;">${activeUser} 계좌에 현재 보유 중인 가상 종목이 없습니다.</p>`;
 
       document.getElementById("historyTab").innerHTML = (acc.history && acc.history.length) ? `
         <table>
@@ -1293,8 +1489,13 @@
             }).join("")}
           </tbody>
         </table>
-      ` : `<p style="color:var(--text-muted); padding:12px 4px;">아직 매매 일지가 없습니다.</p>`;
+      ` : `<p style="color:var(--text-muted); padding:12px 4px;">${activeUser} 계좌의 매매 일지가 아직 없습니다.</p>`;
     }
+
+    /* 이벤트 바인딩 */
+    document.querySelectorAll("#userSwitcher .user-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchUser(btn.dataset.user));
+    });
 
     document.querySelectorAll("#chartMetricBtns .filter-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1398,11 +1599,12 @@
     });
 
     document.getElementById("resetBtn").addEventListener("click", async () => {
-      const input = prompt("초기화할 가상 시드머니(원)를 입력하세요:", "10000000");
+      const input = prompt(`[${activeUser}] 계좌만 초기화합니다.\n초기 가상 시드머니(원)를 입력하세요:`, "10000000");
       if (input === null) return;
       const seed = Math.max(10000, Math.round(Number(input) || DEFAULT_INITIAL_CASH));
-      currentAccount = { initialCash: seed, cash: seed, holdings: {}, history: [] };
-      const ok = await pushTradesToGit(`chore: reset paper trading account (${seed} KRW)`);
+      try { await fetchTradesFromGit(); } catch (e) {}
+      multiStore.users[activeUser] = createEmptyAccount(seed);
+      const ok = await pushTradesToGit(`chore: reset ${activeUser} account (${seed} KRW)`);
       if (ok) {
         renderPaperTrading();
         updateOrderPreview();
@@ -1410,11 +1612,11 @@
     });
 
     document.getElementById("exportBtn").addEventListener("click", () => {
-      const blob = new Blob([JSON.stringify(currentAccount, null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify(multiStore, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `trades-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `trades-kungkung-dongdong-${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
     });
