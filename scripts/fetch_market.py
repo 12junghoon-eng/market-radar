@@ -15,9 +15,7 @@ TICKERS = [
     {"symbol": "CL=F", "label": "WTI 원유", "region": "CMDTY", "unit": "$", "decimals": 2, "prefix": True},
 ]
 
-# 모의투자 가능한 추천 종목 & ETF 리스트
 WATCHLIST = [
-    # 한국 종목 / ETF
     {"id": "000660.KS", "name": "SK하이닉스", "market": "KR", "sector": "AI 반도체·HBM"},
     {"id": "005930.KS", "name": "삼성전자", "market": "KR", "sector": "AI 반도체·NPU"},
     {"id": "399720.KQ", "name": "가온칩스", "market": "KR", "sector": "AI 반도체·ASIC"},
@@ -27,7 +25,6 @@ WATCHLIST = [
     {"id": "454910.KS", "name": "두산로보틱스", "market": "KR", "sector": "로봇 주도주"},
     {"id": "455850.KS", "name": "TIGER AI반도체핵심공정", "market": "KR", "sector": "반도체 ETF"},
     {"id": "445290.KS", "name": "KODEX K-로봇액티브", "market": "KR", "sector": "로봇 ETF"},
-    # 미국 종목 / ETF
     {"id": "AVGO", "name": "브로드컴 (AVGO)", "market": "US", "sector": "AI 반도체·ASIC"},
     {"id": "MU", "name": "마이크론 (MU)", "market": "US", "sector": "AI 메모리·HBM"},
     {"id": "QCOM", "name": "퀄컴 (QCOM)", "market": "US", "sector": "온디바이스 AI"},
@@ -38,6 +35,8 @@ WATCHLIST = [
     {"id": "JETS", "name": "JETS (미 항공 ETF)", "market": "US", "sector": "항공 ETF"},
 ]
 
+MAX_HISTORY_POINTS = 140  # 약 1주일치 1시간 단위 데이터 유지
+
 def format_value(val, item):
     fmt = f"{{:,.{item['decimals']}f}}".format(val)
     if item.get("prefix"):
@@ -46,27 +45,36 @@ def format_value(val, item):
 
 def get_price_info(symbol):
     try:
-        hist = yf.Ticker(symbol).history(period="5d")
-        if len(hist) >= 2:
-            prev_c = float(hist["Close"].iloc[-2])
-            curr_c = float(hist["Close"].iloc[-1])
+        # 장중 최신 가격 반영을 위해 1일 15분봉 우선 조회 후 없으면 일봉 fallback
+        t = yf.Ticker(symbol)
+        intra = t.history(period="1d", interval="15m")
+        daily = t.history(period="5d")
+        if len(daily) >= 2:
+            prev_c = float(daily["Close"].iloc[-2])
+            curr_c = float(intra["Close"].iloc[-1]) if len(intra) >= 1 else float(daily["Close"].iloc[-1])
             pct = ((curr_c - prev_c) / prev_c) * 100
             return curr_c, pct
-        elif len(hist) == 1:
-            return float(hist["Close"].iloc[-1]), 0.0
+        elif len(daily) == 1:
+            curr_c = float(intra["Close"].iloc[-1]) if len(intra) >= 1 else float(daily["Close"].iloc[-1])
+            return curr_c, 0.0
     except Exception:
         pass
     return None, 0.0
 
 def fetch_all():
     kst = timezone(timedelta(hours=9))
-    now_str = datetime.now(kst).strftime("%Y.%m.%d %H:%M KST")
+    now_dt = datetime.now(kst)
+    now_str = now_dt.strftime("%Y.%m.%d %H:%M KST")
+    short_time = now_dt.strftime("%m/%d %H:%M")
+
     macro_list = []
+    raw_numbers = {}
     usd_krw = 1325.0
 
     for item in TICKERS:
         curr_close, pct = get_price_info(item["symbol"])
         if curr_close is not None:
+            raw_numbers[item["symbol"]] = round(curr_close, item["decimals"])
             if item["symbol"] == "KRW=X":
                 usd_krw = curr_close
             sign = "+" if pct > 0 else ""
@@ -86,7 +94,6 @@ def fetch_all():
             "type": change_type
         })
 
-    # 추천 종목/ETF 현재가 수집 (원화 환산가 포함)
     quotes = []
     for w in WATCHLIST:
         price, pct = get_price_info(w["id"])
@@ -106,14 +113,37 @@ def fetch_all():
         with open("data.json", "r", encoding="utf-8") as f:
             existing = json.load(f)
         sectors = existing.get("sectors", [])
+        history = existing.get("history", [])
     except FileNotFoundError:
         sectors = []
+        history = []
+
+    # 시간대별 스냅샷 포인트 추가
+    snapshot_point = {
+        "time": short_time,
+        "kospi": raw_numbers.get("^KS11"),
+        "kosdaq": raw_numbers.get("^KQ11"),
+        "sp500": raw_numbers.get("^GSPC"),
+        "nasdaq": raw_numbers.get("^IXIC"),
+        "usdKrw": raw_numbers.get("KRW=X"),
+        "wti": raw_numbers.get("CL=F")
+    }
+
+    # 같은 시각(분 단위 동일) 중복 방지
+    if not history or history[-1].get("time") != short_time:
+        history.append(snapshot_point)
+    else:
+        history[-1] = snapshot_point
+
+    if len(history) > MAX_HISTORY_POINTS:
+        history = history[-MAX_HISTORY_POINTS:]
 
     output = {
         "updatedAt": now_str,
         "usdKrw": round(usd_krw, 2),
         "macro": macro_list,
         "quotes": quotes,
+        "history": history,
         "sectors": sectors
     }
 
