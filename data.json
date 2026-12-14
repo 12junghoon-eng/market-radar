@@ -1,18 +1,19 @@
 {
-  "updatedAt": "2026.12.14 13:50 KST",
+  "updatedAt": "2026.12.14 13:55 KST",
+  "usdKrw": 1323.79,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,151.86",
-      "change": "+1.73%",
+      "value": "5,149.10",
+      "change": "+1.67%",
       "type": "up"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "734.93",
-      "change": "+3.82%",
+      "value": "733.96",
+      "change": "+3.68%",
       "type": "up"
     },
     {
@@ -39,37 +40,192 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,322.98원",
-      "change": "-0.22%",
+      "value": "1,323.79원",
+      "change": "-0.16%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,723.80",
-      "change": "-0.53%",
+      "value": "$3,724.50",
+      "change": "-0.51%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$43.36",
-      "change": "+0.16%",
+      "value": "$43.38",
+      "change": "+0.21%",
       "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.42",
-      "change": "+0.60%",
+      "value": "$5.43",
+      "change": "+0.71%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$77.95",
-      "change": "+0.97%",
+      "value": "$77.99",
+      "change": "+1.02%",
       "type": "up"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "000660.KS",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "sector": "AI 반도체·HBM",
+      "nativePrice": 1207000.0,
+      "krwPrice": 1207000,
+      "changePct": 3.61
+    },
+    {
+      "id": "005930.KS",
+      "name": "삼성전자",
+      "market": "KR",
+      "sector": "AI 반도체·NPU",
+      "nativePrice": 176600.0,
+      "krwPrice": 176600,
+      "changePct": 0.4
+    },
+    {
+      "id": "399720.KQ",
+      "name": "가온칩스",
+      "market": "KR",
+      "sector": "AI 반도체·ASIC",
+      "nativePrice": 36300.0,
+      "krwPrice": 36300,
+      "changePct": 9.01
+    },
+    {
+      "id": "346010.KQ",
+      "name": "큐알티",
+      "market": "KR",
+      "sector": "국산 AI 반도체",
+      "nativePrice": 1000.0,
+      "krwPrice": 1000,
+      "changePct": 0.0
+    },
+    {
+      "id": "003490.KS",
+      "name": "대한항공",
+      "market": "KR",
+      "sector": "항공·유가 수혜",
+      "nativePrice": 32900.0,
+      "krwPrice": 32900,
+      "changePct": 5.11
+    },
+    {
+      "id": "277810.KQ",
+      "name": "레인보우로보틱스",
+      "market": "KR",
+      "sector": "코스닥·로봇",
+      "nativePrice": 564000.0,
+      "krwPrice": 564000,
+      "changePct": 2.36
+    },
+    {
+      "id": "454910.KS",
+      "name": "두산로보틱스",
+      "market": "KR",
+      "sector": "로봇 주도주",
+      "nativePrice": 57700.0,
+      "krwPrice": 57700,
+      "changePct": -1.37
+    },
+    {
+      "id": "455850.KS",
+      "name": "TIGER AI반도체핵심공정",
+      "market": "KR",
+      "sector": "반도체 ETF",
+      "nativePrice": 17645.0,
+      "krwPrice": 17645,
+      "changePct": 1.47
+    },
+    {
+      "id": "445290.KS",
+      "name": "KODEX K-로봇액티브",
+      "market": "KR",
+      "sector": "로봇 ETF",
+      "nativePrice": 28885.0,
+      "krwPrice": 28885,
+      "changePct": 0.68
+    },
+    {
+      "id": "AVGO",
+      "name": "브로드컴 (AVGO)",
+      "market": "US",
+      "sector": "AI 반도체·ASIC",
+      "nativePrice": 350.8,
+      "krwPrice": 464386,
+      "changePct": 8.72
+    },
+    {
+      "id": "MU",
+      "name": "마이크론 (MU)",
+      "market": "US",
+      "sector": "AI 메모리·HBM",
+      "nativePrice": 756.75,
+      "krwPrice": 1001778,
+      "changePct": 6.62
+    },
+    {
+      "id": "QCOM",
+      "name": "퀄컴 (QCOM)",
+      "market": "US",
+      "sector": "온디바이스 AI",
+      "nativePrice": 155.65,
+      "krwPrice": 206048,
+      "changePct": 2.43
+    },
+    {
+      "id": "ARM",
+      "name": "ARM (ARM)",
+      "market": "US",
+      "sector": "AI 칩 설계",
+      "nativePrice": 156.95,
+      "krwPrice": 207769,
+      "changePct": 3.18
+    },
+    {
+      "id": "DAL",
+      "name": "델타항공 (DAL)",
+      "market": "US",
+      "sector": "항공·유가 수혜",
+      "nativePrice": 85.58,
+      "krwPrice": 113290,
+      "changePct": 6.76
+    },
+    {
+      "id": "TSLA",
+      "name": "테슬라 (TSLA)",
+      "market": "US",
+      "sector": "로봇·자율주행",
+      "nativePrice": 349.17,
+      "krwPrice": 462228,
+      "changePct": 0.37
+    },
+    {
+      "id": "SOXX",
+      "name": "SOXX (미 반도체 ETF)",
+      "market": "US",
+      "sector": "반도체 ETF",
+      "nativePrice": 133.75,
+      "krwPrice": 177057,
+      "changePct": 3.89
+    },
+    {
+      "id": "JETS",
+      "name": "JETS (미 항공 ETF)",
+      "market": "US",
+      "sector": "항공 ETF",
+      "nativePrice": 29.23,
+      "krwPrice": 38694,
+      "changePct": 7.23
     }
   ],
   "sectors": [
