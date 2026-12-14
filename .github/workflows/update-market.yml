@@ -2,9 +2,9 @@ name: Update Market Data
 
 on:
   schedule:
-    # 매시 정각 실행 (UTC 기준: 월~금 00~07시 = KST 09~16시 국장 / 월~토 13~22시 = KST 22~07시 미장)
-    - cron: '0 0-7 * * 1-5'
-    - cron: '0 13-22 * * 1-6'
+    # 매시 17분 실행 (정각 서버 부하 스킵 방지 / UTC 기준: 월~금 00~08시 = KST 09:17~17:17 국장 / 월~토 13~22시 = KST 22:17~07:17 미장)
+    - cron: '17 0-8 * * 1-5'
+    - cron: '17 13-22 * * 1-6'
   workflow_dispatch:
 
 permissions:
