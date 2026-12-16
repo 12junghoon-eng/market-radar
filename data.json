@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.16 15:39 KST",
-  "usdKrw": 1349.98,
+  "updatedAt": "2026.12.16 20:43 KST",
+  "usdKrw": 1354.08,
   "macro": [
     {
       "label": "KOSPI",
@@ -40,36 +40,36 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,349.98원",
-      "change": "+2.02%",
+      "value": "1,354.08원",
+      "change": "+2.33%",
       "type": "up"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,699.70",
-      "change": "-1.03%",
+      "value": "$3,676.50",
+      "change": "-1.65%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.45",
-      "change": "-1.14%",
+      "value": "$42.22",
+      "change": "-1.67%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.34",
-      "change": "+1.76%",
+      "value": "$5.31",
+      "change": "+1.34%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$76.43",
-      "change": "+0.46%",
+      "value": "$76.99",
+      "change": "+1.20%",
       "type": "up"
     }
   ],
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 349.88,
-      "krwPrice": 472331,
+      "krwPrice": 473766,
       "changePct": 0.51
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 743.75,
-      "krwPrice": 1004048,
+      "krwPrice": 1007097,
       "changePct": 0.55
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 145.87,
-      "krwPrice": 196922,
+      "krwPrice": 197520,
       "changePct": -1.67
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 156.42,
-      "krwPrice": 211164,
+      "krwPrice": 211805,
       "changePct": 2.98
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 80.36,
-      "krwPrice": 108484,
+      "krwPrice": 108814,
       "changePct": -1.66
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 366.24,
-      "krwPrice": 494417,
+      "krwPrice": 495918,
       "changePct": 1.01
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 128.36,
-      "krwPrice": 173280,
+      "krwPrice": 173806,
       "changePct": -0.78
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.95,
-      "krwPrice": 37732,
+      "krwPrice": 37847,
       "changePct": -1.1
     }
   ],
@@ -264,6 +264,15 @@
       "nasdaq": 23108.89,
       "usdKrw": 1349.98,
       "wti": 76.43
+    },
+    {
+      "time": "12/16 20:43",
+      "kospi": 5025.94,
+      "kosdaq": 729.67,
+      "sp500": 6893.76,
+      "nasdaq": 23108.89,
+      "usdKrw": 1354.08,
+      "wti": 76.99
     }
   ],
   "sectors": [
@@ -281,22 +290,22 @@
       "avg1d": 0.49,
       "avg5d": 0.88,
       "summary": "바스켓 평균 1일 +0.49% · 5일 +0.88% (SOXX(-0.78%), AVGO(+0.51%), 000660.KS(+1.73%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.78%), AVGO(+0.51%), 000660.KS(+1.73%). 최신 관련 이슈: Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+      "catalyst": "주요 지표 흐름: SOXX(-0.78%), AVGO(+0.51%), 000660.KS(+1.73%). 최신 관련 이슈: Why Broadcom Is a Top AI Stock for 2027",
       "news": [
         {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html"
+          "title": "Why Broadcom Is a Top AI Stock for 2027",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/16/why-broadcom-is-a-top-ai-stock-for-2027/"
+        },
+        {
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp"
         },
         {
           "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
           "publisher": "Motley Fool",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/"
-        },
-        {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
         }
       ],
       "etfUs": [
@@ -383,8 +392,13 @@
       "avg1d": -0.87,
       "avg5d": -0.85,
       "summary": "바스켓 평균 1일 -0.87% · 5일 -0.85% (JETS(-1.10%), DAL(-1.66%), 003490.KS(+0.16%))",
-      "catalyst": "주요 지표 흐름: JETS(-1.10%), DAL(-1.66%), 003490.KS(+0.16%). 최신 관련 이슈: Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks",
+      "catalyst": "주요 지표 흐름: JETS(-1.10%), DAL(-1.66%), 003490.KS(+0.16%). 최신 관련 이슈: Should You Invest in the U.S. Global Jets ETF (JETS)?",
       "news": [
+        {
+          "title": "Should You Invest in the U.S. Global Jets ETF (JETS)?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/invest-u-global-jets-etf-102003598.html"
+        },
         {
           "title": "Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks",
           "publisher": "Trefis",
@@ -394,11 +408,6 @@
           "title": "Airlines Stocks Get a Holiday Surprise",
           "publisher": "Barrons.com",
           "url": "https://www.barrons.com/articles/airlines-stocks-oil-prices-holiday-surprise-6a75c73d?siteid=yhoof2&yptr=yahoo"
-        },
-        {
-          "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/"
         }
       ],
       "etfUs": [
@@ -433,22 +442,22 @@
       "avg1d": -2.62,
       "avg5d": 1.43,
       "summary": "바스켓 평균 1일 -2.62% · 5일 +1.43% (ROBO(-0.17%), TSLA(+1.01%), 277810.KQ(-8.70%))",
-      "catalyst": "주요 지표 흐름: ROBO(-0.17%), TSLA(+1.01%), 277810.KQ(-8.70%). 최신 관련 이슈: Tesla stock jumps after EU votes to approve Assisted Driving",
+      "catalyst": "주요 지표 흐름: ROBO(-0.17%), TSLA(+1.01%), 277810.KQ(-8.70%). 최신 관련 이슈: EU approves Tesla’s self-driving system",
       "news": [
         {
-          "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html"
+          "title": "EU approves Tesla’s self-driving system",
+          "publisher": "Just Auto",
+          "url": "https://www.just-auto.com/news/eu-approves-teslas-self-driving-system/"
         },
         {
-          "title": "Tesla wins EU approval for full self-driving, stock gains",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/tesla-wins-eu-approval-for-full-self-driving-stock-gains-153649770.html"
+          "title": "Musk Said EU and China FSD Approval Could Come “This Month.” Europe Voted Yes. Is China Next?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/musk-said-eu-and-china-fsd-approval-could-come-this-month-europe-voted-yes-is-china-next?ref=yahoofinance&tlnk=yf-261216-577gj237"
         },
         {
-          "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/"
+          "title": "Tesla Jumps as EU States Approve Its Assisted Driving System, Formerly FSD. “The Software Is Ready to Go”",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/tesla-jumps-as-eu-states-approve-its-assisted-driving-system-formerly-fsd-the-software-is-ready-to-go?ref=yahoofinance&tlnk=yf-261216-5m459ghr"
         }
       ],
       "etfUs": [
