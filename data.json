@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026.12.17 11:32 KST",
-  "usdKrw": 1350.19,
+  "updatedAt": "2026.12.17 14:45 KST",
+  "usdKrw": 1348.08,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,147.48",
-      "change": "+2.14%",
+      "value": "5,131.24",
+      "change": "+1.82%",
       "type": "up"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "742.32",
-      "change": "+1.34%",
+      "value": "739.06",
+      "change": "+0.89%",
       "type": "up"
     },
     {
@@ -40,36 +40,36 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,350.19원",
-      "change": "+0.69%",
+      "value": "1,348.08원",
+      "change": "+0.54%",
       "type": "up"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,699.40",
-      "change": "-1.04%",
-      "type": "down"
+      "value": "$3,694.90",
+      "change": "+1.54%",
+      "type": "up"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.97",
-      "change": "+0.06%",
+      "value": "$43.04",
+      "change": "+4.02%",
       "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
       "value": "$5.42",
-      "change": "+3.29%",
+      "change": "+3.82%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$79.42",
-      "change": "+4.39%",
+      "value": "$79.97",
+      "change": "+2.08%",
       "type": "up"
     }
   ],
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1225500.0,
-      "krwPrice": 1225500,
-      "changePct": 4.21
+      "nativePrice": 1221000.0,
+      "krwPrice": 1221000,
+      "changePct": 3.83
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 178300.0,
-      "krwPrice": 178300,
-      "changePct": 2.47
+      "nativePrice": 178000.0,
+      "krwPrice": 178000,
+      "changePct": 2.3
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 37050.0,
-      "krwPrice": 37050,
-      "changePct": 1.51
+      "nativePrice": 36950.0,
+      "krwPrice": 36950,
+      "changePct": 1.23
     },
     {
       "id": "346010.KQ",
@@ -124,36 +124,36 @@
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 547000.0,
-      "krwPrice": 547000,
-      "changePct": -2.32
+      "nativePrice": 539000.0,
+      "krwPrice": 539000,
+      "changePct": -3.75
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 55800.0,
-      "krwPrice": 55800,
-      "changePct": 1.82
+      "nativePrice": 55600.0,
+      "krwPrice": 55600,
+      "changePct": 1.46
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 19100.0,
-      "krwPrice": 19100,
-      "changePct": 3.52
+      "nativePrice": 19145.0,
+      "krwPrice": 19145,
+      "changePct": 3.77
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 28750.0,
-      "krwPrice": 28750,
-      "changePct": 1.11
+      "nativePrice": 28500.0,
+      "krwPrice": 28500,
+      "changePct": 0.23
     },
     {
       "id": "AVGO",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 359.73,
-      "krwPrice": 485704,
+      "krwPrice": 484945,
       "changePct": 2.79
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 800.76,
-      "krwPrice": 1081172,
+      "krwPrice": 1079482,
       "changePct": 7.74
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 157.05,
-      "krwPrice": 212047,
+      "krwPrice": 211716,
       "changePct": 7.58
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 170.73,
-      "krwPrice": 230518,
+      "krwPrice": 230158,
       "changePct": 9.13
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 79.4,
-      "krwPrice": 107205,
+      "krwPrice": 107038,
       "changePct": -1.21
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 363.44,
-      "krwPrice": 490713,
+      "krwPrice": 489946,
       "changePct": -0.75
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 136.7,
-      "krwPrice": 184571,
+      "krwPrice": 184283,
       "changePct": 6.46
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.35,
-      "krwPrice": 36934,
+      "krwPrice": 36877,
       "changePct": -2.16
     }
   ],
@@ -291,6 +291,15 @@
       "nasdaq": 23429.28,
       "usdKrw": 1350.19,
       "wti": 79.42
+    },
+    {
+      "time": "12/17 14:45",
+      "kospi": 5131.24,
+      "kosdaq": 739.06,
+      "sp500": 6969.9,
+      "nasdaq": 23429.28,
+      "usdKrw": 1348.08,
+      "wti": 79.97
     }
   ],
   "sectors": [
@@ -305,10 +314,10 @@
         "earnings"
       ],
       "score": 97,
-      "avg1d": 4.49,
-      "avg5d": 6.52,
-      "summary": "바스켓 평균 1일 +4.49% · 5일 +6.52% (SOXX(+6.46%), AVGO(+2.79%), 000660.KS(+4.21%))",
-      "catalyst": "주요 지표 흐름: SOXX(+6.46%), AVGO(+2.79%), 000660.KS(+4.21%). 최신 관련 이슈: Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+      "avg1d": 4.36,
+      "avg5d": 6.39,
+      "summary": "바스켓 평균 1일 +4.36% · 5일 +6.39% (SOXX(+6.46%), AVGO(+2.79%), 000660.KS(+3.83%))",
+      "catalyst": "주요 지표 흐름: SOXX(+6.46%), AVGO(+2.79%), 000660.KS(+3.83%). 최신 관련 이슈: Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
       "news": [
         {
           "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
@@ -321,9 +330,9 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
         },
         {
-          "title": "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+          "title": "What Does Broadcom (AVGO) TrueSource Security Launch Mean For Its Software Push?",
           "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-fair-value-021137749.html"
+          "url": "https://finance.yahoo.com/technology/articles/does-broadcom-avgo-truesource-security-031508873.html"
         }
       ],
       "etfUs": [
@@ -356,10 +365,10 @@
         "momentum"
       ],
       "score": 96,
-      "avg1d": 5.17,
-      "avg5d": 4.24,
-      "summary": "바스켓 평균 1일 +5.17% · 5일 +4.24% (QCOM(+7.58%), ARM(+9.13%), 005930.KS(+2.47%), 399720.KQ(+1.51%))",
-      "catalyst": "주요 지표 흐름: QCOM(+7.58%), ARM(+9.13%), 005930.KS(+2.47%), 399720.KQ(+1.51%). 최신 관련 이슈: Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+      "avg1d": 5.06,
+      "avg5d": 4.12,
+      "summary": "바스켓 평균 1일 +5.06% · 5일 +4.12% (QCOM(+7.58%), ARM(+9.13%), 005930.KS(+2.30%), 399720.KQ(+1.23%))",
+      "catalyst": "주요 지표 흐름: QCOM(+7.58%), ARM(+9.13%), 005930.KS(+2.30%), 399720.KQ(+1.23%). 최신 관련 이슈: Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
       "news": [
         {
           "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
@@ -407,11 +416,11 @@
         "momentum",
         "earnings"
       ],
-      "score": 74,
-      "avg1d": 0.08,
-      "avg5d": 0.89,
-      "summary": "바스켓 평균 1일 +0.08% · 5일 +0.89% (ROBO(+3.30%), TSLA(-0.75%), 277810.KQ(-2.32%))",
-      "catalyst": "주요 지표 흐름: ROBO(+3.30%), TSLA(-0.75%), 277810.KQ(-2.32%). 최신 관련 이슈: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "score": 71,
+      "avg1d": -0.4,
+      "avg5d": 0.38,
+      "summary": "바스켓 평균 1일 -0.40% · 5일 +0.38% (ROBO(+3.30%), TSLA(-0.75%), 277810.KQ(-3.75%))",
+      "catalyst": "주요 지표 흐름: ROBO(+3.30%), TSLA(-0.75%), 277810.KQ(-3.75%). 최신 관련 이슈: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
       "news": [
         {
           "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
@@ -419,14 +428,14 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo"
         },
         {
-          "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/"
+          "title": "Coinbase takes on Wall Street with stock perpetuals",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html"
         },
         {
-          "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2"
+          "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/"
         }
       ],
       "etfUs": [
