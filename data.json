@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026.12.18 14:12 KST",
-  "usdKrw": 1342.84,
+  "updatedAt": "2026.12.18 20:15 KST",
+  "usdKrw": 1347.67,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,155.70",
-      "change": "+0.04%",
-      "type": "up"
+      "value": "5,122.09",
+      "change": "-0.61%",
+      "type": "down"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "749.20",
-      "change": "+2.28%",
+      "value": "745.12",
+      "change": "+0.22%",
       "type": "up"
     },
     {
@@ -40,36 +40,36 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,342.84원",
-      "change": "-0.77%",
+      "value": "1,347.67원",
+      "change": "-0.41%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,688.70",
-      "change": "-1.23%",
+      "value": "$3,671.00",
+      "change": "-1.70%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.83",
-      "change": "-1.14%",
+      "value": "$42.80",
+      "change": "-1.20%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.45",
-      "change": "+0.73%",
+      "value": "$5.44",
+      "change": "+0.61%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$80.54",
-      "change": "-1.19%",
+      "value": "$79.93",
+      "change": "-1.94%",
       "type": "down"
     }
   ],
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1225000.0,
-      "krwPrice": 1225000,
-      "changePct": 0.08
+      "nativePrice": 1212000.0,
+      "krwPrice": 1212000,
+      "changePct": -0.98
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 177500.0,
-      "krwPrice": 177500,
-      "changePct": -0.84
+      "nativePrice": 176400.0,
+      "krwPrice": 176400,
+      "changePct": -1.45
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 36700.0,
-      "krwPrice": 36700,
-      "changePct": -1.08
+      "nativePrice": 36250.0,
+      "krwPrice": 36250,
+      "changePct": -2.29
     },
     {
       "id": "346010.KQ",
@@ -115,45 +115,45 @@
       "name": "대한항공",
       "market": "KR",
       "sector": "항공·유가 수혜",
-      "nativePrice": 29700.0,
-      "krwPrice": 29700,
-      "changePct": 0.17
+      "nativePrice": 29550.0,
+      "krwPrice": 29550,
+      "changePct": -0.34
     },
     {
       "id": "277810.KQ",
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 532000.0,
-      "krwPrice": 532000,
-      "changePct": -3.62
+      "nativePrice": 525000.0,
+      "krwPrice": 525000,
+      "changePct": -4.89
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 56100.0,
-      "krwPrice": 56100,
-      "changePct": -0.53
+      "nativePrice": 55800.0,
+      "krwPrice": 55800,
+      "changePct": -1.06
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 19080.0,
-      "krwPrice": 19080,
-      "changePct": -1.14
+      "nativePrice": 18950.0,
+      "krwPrice": 18950,
+      "changePct": -1.81
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 28705.0,
-      "krwPrice": 28705,
-      "changePct": -0.36
+      "nativePrice": 28485.0,
+      "krwPrice": 28485,
+      "changePct": -1.13
     },
     {
       "id": "AVGO",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 389.05,
-      "krwPrice": 522432,
+      "krwPrice": 524311,
       "changePct": 7.87
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 862.47,
-      "krwPrice": 1158166,
+      "krwPrice": 1162332,
       "changePct": 7.57
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 168.14,
-      "krwPrice": 225785,
+      "krwPrice": 226597,
       "changePct": 6.95
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 192.63,
-      "krwPrice": 258671,
+      "krwPrice": 259602,
       "changePct": 12.79
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 80.11,
-      "krwPrice": 107582,
+      "krwPrice": 107969,
       "changePct": 0.9
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 376.1,
-      "krwPrice": 505035,
+      "krwPrice": 506852,
       "changePct": 3.45
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 148.79,
-      "krwPrice": 199801,
+      "krwPrice": 200520,
       "changePct": 8.73
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.53,
-      "krwPrice": 36975,
+      "krwPrice": 37108,
       "changePct": 0.64
     }
   ],
@@ -336,6 +336,15 @@
       "nasdaq": 24423.41,
       "usdKrw": 1342.84,
       "wti": 80.54
+    },
+    {
+      "time": "12/18 20:15",
+      "kospi": 5122.09,
+      "kosdaq": 745.12,
+      "sp500": 7198.04,
+      "nasdaq": 24423.41,
+      "usdKrw": 1347.67,
+      "wti": 79.93
     }
   ],
   "sectors": [
@@ -350,10 +359,10 @@
         "earnings"
       ],
       "score": 99,
-      "avg1d": 5.56,
-      "avg5d": 9.84,
-      "summary": "바스켓 평균 1일 +5.56% · 5일 +9.84% (SOXX(+8.73%), AVGO(+7.87%), 000660.KS(+0.08%))",
-      "catalyst": "주요 지표 흐름: SOXX(+8.73%), AVGO(+7.87%), 000660.KS(+0.08%). 최신 관련 이슈: Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+      "avg1d": 5.21,
+      "avg5d": 9.5,
+      "summary": "바스켓 평균 1일 +5.21% · 5일 +9.50% (SOXX(+8.73%), AVGO(+7.87%), 000660.KS(-0.98%))",
+      "catalyst": "주요 지표 흐름: SOXX(+8.73%), AVGO(+7.87%), 000660.KS(-0.98%). 최신 관련 이슈: Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
       "news": [
         {
           "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
@@ -361,14 +370,14 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
         },
         {
-          "title": "Could Nvidia be 'dead money' for a while?",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html"
+          "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
+          "publisher": "Reuters",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
         },
         {
-          "title": "Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcom-says-5-customers-drive-half-its-sales-165851446.html"
+          "title": "Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/astera-labs-just-gained-32-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261218-39pfc2q5"
         }
       ],
       "etfUs": [
@@ -400,26 +409,26 @@
       "styles": [
         "momentum"
       ],
-      "score": 96,
-      "avg1d": 4.46,
-      "avg5d": 5.3,
-      "summary": "바스켓 평균 1일 +4.46% · 5일 +5.30% (QCOM(+6.95%), ARM(+12.79%), 005930.KS(-0.84%), 399720.KQ(-1.08%))",
-      "catalyst": "주요 지표 흐름: QCOM(+6.95%), ARM(+12.79%), 005930.KS(-0.84%), 399720.KQ(-1.08%). 최신 관련 이슈: BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+      "score": 93,
+      "avg1d": 4.0,
+      "avg5d": 4.84,
+      "summary": "바스켓 평균 1일 +4.00% · 5일 +4.84% (QCOM(+6.95%), ARM(+12.79%), 005930.KS(-1.45%), 399720.KQ(-2.29%))",
+      "catalyst": "주요 지표 흐름: QCOM(+6.95%), ARM(+12.79%), 005930.KS(-1.45%), 399720.KQ(-2.29%). 최신 관련 이슈: Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
       "news": [
+        {
+          "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585"
+        },
+        {
+          "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh"
+        },
         {
           "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
           "publisher": "Stocktwits",
           "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5"
-        },
-        {
-          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv"
-        },
-        {
-          "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/qualcomm-climbs-6-as-chip-rally-extends-on-trumps-reported-offer-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261217-29283g4v"
         }
       ],
       "etfUs": [
@@ -452,26 +461,26 @@
         "momentum",
         "earnings"
       ],
-      "score": 81,
-      "avg1d": 1.48,
-      "avg5d": 2.56,
-      "summary": "바스켓 평균 1일 +1.48% · 5일 +2.56% (ROBO(+4.62%), TSLA(+3.45%), 277810.KQ(-3.62%))",
-      "catalyst": "주요 지표 흐름: ROBO(+4.62%), TSLA(+3.45%), 277810.KQ(-3.62%). 최신 관련 이슈: Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+      "score": 79,
+      "avg1d": 1.06,
+      "avg5d": 2.14,
+      "summary": "바스켓 평균 1일 +1.06% · 5일 +2.14% (ROBO(+4.62%), TSLA(+3.45%), 277810.KQ(-4.89%))",
+      "catalyst": "주요 지표 흐름: ROBO(+4.62%), TSLA(+3.45%), 277810.KQ(-4.89%). 최신 관련 이슈: Electric Vehicles Today - Charging Networks Drive Future Growth in Clean Transportation",
       "news": [
         {
-          "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html"
+          "title": "Electric Vehicles Today - Charging Networks Drive Future Growth in Clean Transportation",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-today-charging-networks-104753001.html"
         },
         {
-          "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/"
+          "title": "South Korea to introduce tax credits supporting the domestic EV industry",
+          "publisher": "Just Auto",
+          "url": "https://www.just-auto.com/news/south-korea-to-introduce-tax-credits-supporting-the-domestic-ev-industry/"
         },
         {
-          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+          "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/"
+          "url": "https://www.fool.com/investing/2026/12/18/tesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price/"
         }
       ],
       "etfUs": [
@@ -502,10 +511,10 @@
         "macro"
       ],
       "score": 68,
-      "avg1d": 0.57,
-      "avg5d": -3.7,
-      "summary": "바스켓 평균 1일 +0.57% · 5일 -3.70% (JETS(+0.64%), DAL(+0.90%), 003490.KS(+0.17%))",
-      "catalyst": "주요 지표 흐름: JETS(+0.64%), DAL(+0.90%), 003490.KS(+0.17%). 최신 관련 이슈: Should You Invest in the U.S. Global Jets ETF (JETS)?",
+      "avg1d": 0.4,
+      "avg5d": -3.86,
+      "summary": "바스켓 평균 1일 +0.40% · 5일 -3.86% (JETS(+0.64%), DAL(+0.90%), 003490.KS(-0.34%))",
+      "catalyst": "주요 지표 흐름: JETS(+0.64%), DAL(+0.90%), 003490.KS(-0.34%). 최신 관련 이슈: Should You Invest in the U.S. Global Jets ETF (JETS)?",
       "news": [
         {
           "title": "Should You Invest in the U.S. Global Jets ETF (JETS)?",
