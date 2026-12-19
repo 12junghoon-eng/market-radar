@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.19 10:24 KST",
+  "updatedAt": "2026.12.20 02:41 KST",
   "usdKrw": 1344.02,
   "macro": [
     {
@@ -47,29 +47,29 @@
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,675.10",
-      "change": "-1.59%",
+      "value": "$3,677.90",
+      "change": "-1.52%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$43.10",
-      "change": "-0.50%",
+      "value": "$43.14",
+      "change": "-0.42%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.47",
-      "change": "+1.02%",
+      "value": "$5.45",
+      "change": "+0.71%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$81.05",
-      "change": "-0.56%",
+      "value": "$80.69",
+      "change": "-1.01%",
       "type": "down"
     }
   ],
@@ -372,6 +372,15 @@
       "nasdaq": 24885.75,
       "usdKrw": 1344.02,
       "wti": 81.05
+    },
+    {
+      "time": "12/20 02:41",
+      "kospi": 5122.09,
+      "kosdaq": 745.12,
+      "sp500": 7302.84,
+      "nasdaq": 24885.75,
+      "usdKrw": 1344.02,
+      "wti": 80.69
     }
   ],
   "sectors": [
@@ -389,22 +398,22 @@
       "avg1d": -0.18,
       "avg5d": 10.82,
       "summary": "바스켓 평균 1일 -0.18% · 5일 +10.82% (SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%). 최신 관련 이슈: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
+      "catalyst": "주요 지표 흐름: SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%). 최신 관련 이슈: A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
       "news": [
         {
-          "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/18/should-you-sell-broadcom-stock-after-a-20-rally-since-its-earnings-report/"
+          "title": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/a-2-8-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261219-3cr6pvr8"
         },
         {
-          "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
-          "publisher": "Financial Post",
-          "url": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/"
+          "title": "MarketBeat Week In Review - 12/14 - 12/18",
+          "publisher": "MarketBeat",
+          "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance"
         },
         {
-          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
+          "url": "https://www.fool.com/investing/2026/12/19/broadcom-is-down-28-from-its-high-is-it-a-buy-for-2027/"
         }
       ],
       "etfUs": [
@@ -448,14 +457,14 @@
           "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
         },
         {
+          "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+          "publisher": "Barchart",
+          "url": "https://www.barchart.com/story/news/9354597/qcom-stock-alert-how-to-play-shares-as-qualcomm-slashes-5-of-alphawave-jobs"
+        },
+        {
           "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
           "publisher": "Barrons.com",
           "url": "https://www.barrons.com/articles/qualcomm-stock-layoffs-ai-chips-14847169?siteid=yhoof2&yptr=yahoo"
-        },
-        {
-          "title": "BlackBerry Soars 12% on Record QNX Quarter as CEO Sees “Compounding Waves of Growth”",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth?ref=yahoofinance&tlnk=yf-261218-88mm93jh"
         }
       ],
       "etfUs": [
@@ -492,22 +501,22 @@
       "avg1d": 0.21,
       "avg5d": 5.55,
       "summary": "바스켓 평균 1일 +0.21% · 5일 +5.55% (ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%))",
-      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
+      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: 2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
       "news": [
         {
-          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html"
+          "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/"
         },
         {
-          "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s"
+          "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+          "publisher": "TheStreet",
+          "url": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist"
         },
         {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+          "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r"
         }
       ],
       "etfUs": [
