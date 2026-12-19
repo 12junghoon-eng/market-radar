@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.20 02:41 KST",
+  "updatedAt": "2026.12.20 06:28 KST",
   "usdKrw": 1344.02,
   "macro": [
     {
@@ -205,9 +205,9 @@
       "name": "테슬라 (TSLA)",
       "market": "US",
       "sector": "로봇·자율주행",
-      "nativePrice": 393.42,
-      "krwPrice": 528771,
-      "changePct": 4.63
+      "nativePrice": 393.33,
+      "krwPrice": 528643,
+      "changePct": 4.6
     },
     {
       "id": "SOXX",
@@ -381,6 +381,15 @@
       "nasdaq": 24885.75,
       "usdKrw": 1344.02,
       "wti": 80.69
+    },
+    {
+      "time": "12/20 06:28",
+      "kospi": 5122.09,
+      "kosdaq": 745.12,
+      "sp500": 7302.84,
+      "nasdaq": 24885.75,
+      "usdKrw": 1344.02,
+      "wti": 80.69
     }
   ],
   "sectors": [
@@ -449,8 +458,13 @@
       "avg1d": -0.44,
       "avg5d": 8.74,
       "summary": "바스켓 평균 1일 -0.44% · 5일 +8.74% (QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%))",
-      "catalyst": "주요 지표 흐름: QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%). 최신 관련 이슈: Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "catalyst": "주요 지표 흐름: QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%). 최신 관련 이슈: Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
       "news": [
+        {
+          "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html"
+        },
         {
           "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
           "publisher": "Barrons.com",
@@ -460,11 +474,6 @@
           "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
           "publisher": "Barchart",
           "url": "https://www.barchart.com/story/news/9354597/qcom-stock-alert-how-to-play-shares-as-qualcomm-slashes-5-of-alphawave-jobs"
-        },
-        {
-          "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/qualcomm-stock-layoffs-ai-chips-14847169?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "etfUs": [
@@ -498,25 +507,25 @@
         "earnings"
       ],
       "score": 81,
-      "avg1d": 0.21,
-      "avg5d": 5.55,
-      "summary": "바스켓 평균 1일 +0.21% · 5일 +5.55% (ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%))",
-      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: 2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+      "avg1d": 0.2,
+      "avg5d": 5.54,
+      "summary": "바스켓 평균 1일 +0.20% · 5일 +5.54% (ROBO(+0.89%), TSLA(+4.60%), 277810.KQ(-4.89%))",
+      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.60%), 277810.KQ(-4.89%). 최신 관련 이슈: Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
       "news": [
         {
-          "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+          "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/"
+          "url": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/"
         },
         {
-          "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist"
+          "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/"
         },
         {
-          "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r"
+          "url": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&tlnk=yf-261219-xw7m54ww"
         }
       ],
       "etfUs": [
