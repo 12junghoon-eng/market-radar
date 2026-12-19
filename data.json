@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.19 07:10 KST",
-  "usdKrw": 1343.01,
+  "updatedAt": "2026.12.19 10:24 KST",
+  "usdKrw": 1344.02,
   "macro": [
     {
       "label": "KOSPI",
@@ -40,9 +40,9 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,343.01원",
-      "change": "-0.75%",
-      "type": "down"
+      "value": "1,344.02원",
+      "change": "+0.39%",
+      "type": "up"
     },
     {
       "label": "국제 금 (Gold)",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 391.36,
-      "krwPrice": 525600,
+      "krwPrice": 525996,
       "changePct": 0.59
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 806.48,
-      "krwPrice": 1083111,
+      "krwPrice": 1083925,
       "changePct": -6.2
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 168.97,
-      "krwPrice": 226928,
+      "krwPrice": 227099,
       "changePct": 0.57
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 195.31,
-      "krwPrice": 262303,
+      "krwPrice": 262501,
       "changePct": 1.41
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 81.66,
-      "krwPrice": 109670,
+      "krwPrice": 109753,
       "changePct": 1.93
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 393.42,
-      "krwPrice": 528374,
+      "krwPrice": 528771,
       "changePct": 4.63
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 148.57,
-      "krwPrice": 199531,
+      "krwPrice": 199681,
       "changePct": -0.14
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.98,
-      "krwPrice": 37577,
+      "krwPrice": 37606,
       "changePct": 1.67
     }
   ],
@@ -363,6 +363,15 @@
       "nasdaq": 24885.75,
       "usdKrw": 1343.01,
       "wti": 81.05
+    },
+    {
+      "time": "12/19 10:24",
+      "kospi": 5122.09,
+      "kosdaq": 745.12,
+      "sp500": 7302.84,
+      "nasdaq": 24885.75,
+      "usdKrw": 1344.02,
+      "wti": 81.05
     }
   ],
   "sectors": [
@@ -380,22 +389,22 @@
       "avg1d": -0.18,
       "avg5d": 10.82,
       "summary": "바스켓 평균 1일 -0.18% · 5일 +10.82% (SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%). 최신 관련 이슈: Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+      "catalyst": "주요 지표 흐름: SOXX(-0.14%), AVGO(+0.59%), 000660.KS(-0.98%). 최신 관련 이슈: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
       "news": [
         {
-          "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw"
-        },
-        {
-          "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-          "publisher": "TipRanks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html"
-        },
-        {
-          "title": "Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027",
+          "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/18/broadcom-vs-sk-hynix-two-ai-powerhouses-but-one-looks-like-a-bargain-for-2027/"
+          "url": "https://www.fool.com/investing/2026/12/18/should-you-sell-broadcom-stock-after-a-20-rally-since-its-earnings-report/"
+        },
+        {
+          "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+          "publisher": "Financial Post",
+          "url": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
         }
       ],
       "etfUs": [
@@ -431,17 +440,17 @@
       "avg1d": -0.44,
       "avg5d": 8.74,
       "summary": "바스켓 평균 1일 -0.44% · 5일 +8.74% (QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%))",
-      "catalyst": "주요 지표 흐름: QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%). 최신 관련 이슈: Qualcomm Layoffs Are the Least of the Stock’s Worries",
+      "catalyst": "주요 지표 흐름: QCOM(+0.57%), ARM(+1.41%), 005930.KS(-1.45%), 399720.KQ(-2.29%). 최신 관련 이슈: Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
       "news": [
-        {
-          "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/qualcomm-stock-layoffs-ai-chips-14847169?siteid=yhoof2&yptr=yahoo"
-        },
         {
           "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
           "publisher": "Barrons.com",
           "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
+          "publisher": "Barrons.com",
+          "url": "https://www.barrons.com/articles/qualcomm-stock-layoffs-ai-chips-14847169?siteid=yhoof2&yptr=yahoo"
         },
         {
           "title": "BlackBerry Soars 12% on Record QNX Quarter as CEO Sees “Compounding Waves of Growth”",
@@ -483,22 +492,22 @@
       "avg1d": 0.21,
       "avg5d": 5.55,
       "summary": "바스켓 평균 1일 +0.21% · 5일 +5.55% (ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%))",
-      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
       "news": [
         {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "publisher": "Investor's Business Daily",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo"
+          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
+          "publisher": "Benzinga",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html"
         },
         {
-          "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/tesla-rises-3-as-seaport-lifts-target-to-483-sees-legitimate-multitrillion-dollar-opportunity?ref=yahoofinance&tlnk=yf-261218-6p85c6x2"
+          "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s"
         },
         {
-          "title": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/musk-calls-china-the-biggest-and-toughest-market-in-the-world-is-teslas-model-y-really-no-1?ref=yahoofinance&tlnk=yf-261218-xfh2jj7c"
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "publisher": "Barrons.com",
+          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "etfUs": [
