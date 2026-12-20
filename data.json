@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.20 06:28 KST",
+  "updatedAt": "2026.12.20 10:05 KST",
   "usdKrw": 1344.02,
   "macro": [
     {
@@ -205,9 +205,9 @@
       "name": "테슬라 (TSLA)",
       "market": "US",
       "sector": "로봇·자율주행",
-      "nativePrice": 393.33,
-      "krwPrice": 528643,
-      "changePct": 4.6
+      "nativePrice": 393.42,
+      "krwPrice": 528771,
+      "changePct": 4.63
     },
     {
       "id": "SOXX",
@@ -390,6 +390,15 @@
       "nasdaq": 24885.75,
       "usdKrw": 1344.02,
       "wti": 80.69
+    },
+    {
+      "time": "12/20 10:05",
+      "kospi": 5122.09,
+      "kosdaq": 745.12,
+      "sp500": 7302.84,
+      "nasdaq": 24885.75,
+      "usdKrw": 1344.02,
+      "wti": 80.69
     }
   ],
   "sectors": [
@@ -507,25 +516,25 @@
         "earnings"
       ],
       "score": 81,
-      "avg1d": 0.2,
-      "avg5d": 5.54,
-      "summary": "바스켓 평균 1일 +0.20% · 5일 +5.54% (ROBO(+0.89%), TSLA(+4.60%), 277810.KQ(-4.89%))",
-      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.60%), 277810.KQ(-4.89%). 최신 관련 이슈: Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "avg1d": 0.21,
+      "avg5d": 5.55,
+      "summary": "바스켓 평균 1일 +0.21% · 5일 +5.55% (ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%))",
+      "catalyst": "주요 지표 흐름: ROBO(+0.89%), TSLA(+4.63%), 277810.KQ(-4.89%). 최신 관련 이슈: Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
       "news": [
         {
-          "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+          "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/"
+          "url": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/"
         },
         {
-          "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/"
+          "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html"
         },
         {
-          "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/musk-used-model-s-or-x-with-ai4-will-ultimately-exceed-their-original-price-teslas-falling-deliveries-need-that?ref=yahoofinance&tlnk=yf-261219-xw7m54ww"
+          "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/"
         }
       ],
       "etfUs": [
