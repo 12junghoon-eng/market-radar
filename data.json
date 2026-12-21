@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026.12.22 00:00 KST",
-  "usdKrw": 1334.49,
+  "updatedAt": "2026.12.22 06:43 KST",
+  "usdKrw": 1333.45,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
       "value": "5,281.99",
-      "change": "+2.55%",
+      "change": "+2.49%",
       "type": "up"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
       "value": "757.13",
-      "change": "+1.37%",
+      "change": "+1.84%",
       "type": "up"
     },
     {
       "label": "S&P 500",
       "region": "US",
-      "value": "7,333.27",
-      "change": "+0.44%",
+      "value": "7,348.54",
+      "change": "+0.65%",
       "type": "up"
     },
     {
       "label": "NASDAQ",
       "region": "US",
-      "value": "24,954.66",
-      "change": "+0.27%",
+      "value": "25,015.19",
+      "change": "+0.51%",
       "type": "up"
     },
     {
       "label": "미국채 10년물",
       "region": "MACRO",
-      "value": "5.0200%",
-      "change": "+0.82%",
+      "value": "5.0100%",
+      "change": "+0.62%",
       "type": "up"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,334.49원",
-      "change": "-0.32%",
+      "value": "1,333.45원",
+      "change": "-0.40%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,649.10",
-      "change": "-0.78%",
+      "value": "$3,634.00",
+      "change": "-1.19%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.38",
-      "change": "-0.87%",
+      "value": "$42.17",
+      "change": "-1.35%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
       "value": "$5.49",
-      "change": "+2.01%",
+      "change": "+2.06%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$81.59",
-      "change": "+0.42%",
+      "value": "$81.80",
+      "change": "+0.68%",
       "type": "up"
     }
   ],
@@ -160,72 +160,72 @@
       "name": "브로드컴 (AVGO)",
       "market": "US",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 394.65,
-      "krwPrice": 526650,
-      "changePct": 0.92
+      "nativePrice": 399.91,
+      "krwPrice": 533260,
+      "changePct": 2.27
     },
     {
       "id": "MU",
       "name": "마이크론 (MU)",
       "market": "US",
       "sector": "AI 메모리·HBM",
-      "nativePrice": 789.96,
-      "krwPrice": 1054194,
-      "changePct": -2.04
+      "nativePrice": 800.83,
+      "krwPrice": 1067867,
+      "changePct": -0.69
     },
     {
       "id": "QCOM",
       "name": "퀄컴 (QCOM)",
       "market": "US",
       "sector": "온디바이스 AI",
-      "nativePrice": 164.13,
-      "krwPrice": 219030,
-      "changePct": -2.8
+      "nativePrice": 165.24,
+      "krwPrice": 220339,
+      "changePct": -2.14
     },
     {
       "id": "ARM",
       "name": "ARM (ARM)",
       "market": "US",
       "sector": "AI 칩 설계",
-      "nativePrice": 193.2,
-      "krwPrice": 257823,
-      "changePct": -1.05
+      "nativePrice": 197.21,
+      "krwPrice": 262970,
+      "changePct": 1.0
     },
     {
       "id": "DAL",
       "name": "델타항공 (DAL)",
       "market": "US",
       "sector": "항공·유가 수혜",
-      "nativePrice": 81.94,
-      "krwPrice": 109348,
-      "changePct": 0.36
+      "nativePrice": 82.21,
+      "krwPrice": 109616,
+      "changePct": 0.68
     },
     {
       "id": "TSLA",
       "name": "테슬라 (TSLA)",
       "market": "US",
       "sector": "로봇·자율주행",
-      "nativePrice": 395.83,
-      "krwPrice": 528231,
-      "changePct": 0.64
+      "nativePrice": 391.4,
+      "krwPrice": 521912,
+      "changePct": -0.49
     },
     {
       "id": "SOXX",
       "name": "SOXX (미 반도체 ETF)",
       "market": "US",
       "sector": "반도체 ETF",
-      "nativePrice": 145.39,
-      "krwPrice": 194021,
-      "changePct": -2.25
+      "nativePrice": 147.51,
+      "krwPrice": 196691,
+      "changePct": -0.83
     },
     {
       "id": "JETS",
       "name": "JETS (미 항공 ETF)",
       "market": "US",
       "sector": "항공 ETF",
-      "nativePrice": 28.01,
-      "krwPrice": 37379,
-      "changePct": 0.14
+      "nativePrice": 27.99,
+      "krwPrice": 37323,
+      "changePct": 0.07
     }
   ],
   "history": [
@@ -417,6 +417,15 @@
       "nasdaq": 24954.66,
       "usdKrw": 1334.49,
       "wti": 81.59
+    },
+    {
+      "time": "12/22 06:43",
+      "kospi": 5281.99,
+      "kosdaq": 757.13,
+      "sp500": 7348.54,
+      "nasdaq": 25015.19,
+      "usdKrw": 1333.45,
+      "wti": 81.8
     }
   ],
   "sectors": [
@@ -430,26 +439,26 @@
       "styles": [
         "momentum"
       ],
-      "score": 89,
-      "avg1d": 0.07,
-      "avg5d": 10.89,
-      "summary": "바스켓 평균 1일 +0.07% · 5일 +10.89% (QCOM(-2.80%), ARM(-1.05%), 005930.KS(+4.27%), 399720.KQ(-0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(-2.80%), ARM(-1.05%), 005930.KS(+4.27%), 399720.KQ(-0.14%). 최신 관련 이슈: Memory Prices Caused “Demand Destruction on the Consumer Side.” Micron’s Pricing Power Just Hit Its First Wall",
+      "score": 92,
+      "avg1d": 0.75,
+      "avg5d": 11.71,
+      "summary": "바스켓 평균 1일 +0.75% · 5일 +11.71% (QCOM(-2.14%), ARM(+1.00%), 005930.KS(+4.27%), 399720.KQ(-0.14%))",
+      "catalyst": "주요 지표 흐름: QCOM(-2.14%), ARM(+1.00%), 005930.KS(+4.27%), 399720.KQ(-0.14%). 최신 관련 이슈: 2 Tech Stocks to Buy in December and Hold for 10 Years",
       "news": [
+        {
+          "title": "2 Tech Stocks to Buy in December and Hold for 10 Years",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/2-tech-stocks-buy-december-hold-for-10-years/"
+        },
+        {
+          "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/"
+        },
         {
           "title": "Memory Prices Caused “Demand Destruction on the Consumer Side.” Micron’s Pricing Power Just Hit Its First Wall",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/memory-prices-caused-demand-destruction-on-the-consumer-side-microns-pricing-power-just-hit-its-first-wall?ref=yahoofinance&tlnk=yf-261221-mppq9rx2"
-        },
-        {
-          "title": "BlackBerry Bolsters FY2027 Outlook: Is QNX Driving the Upside?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-bolsters-fy2027-outlook-qnx-122800998.html"
-        },
-        {
-          "title": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/"
         }
       ],
       "etfUs": [
@@ -472,56 +481,6 @@
       "risk": "뉴스 재료 노출 직후 급등한 소형 테마주는 차익 실현 매물이 빠르게 출회될 위험이 있습니다."
     },
     {
-      "id": "robot-kosdaq",
-      "name": "코스닥 소부장 & 로봇 주도주",
-      "markets": [
-        "kr",
-        "us"
-      ],
-      "styles": [
-        "momentum",
-        "earnings"
-      ],
-      "score": 89,
-      "avg1d": 1.8,
-      "avg5d": 6.89,
-      "summary": "바스켓 평균 1일 +1.80% · 5일 +6.89% (ROBO(+1.55%), TSLA(+0.64%), 277810.KQ(+3.23%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.55%), TSLA(+0.64%), 277810.KQ(+3.23%). 최신 관련 이슈: Six catalysts contributing to Nvidia's latest stock rally",
-      "news": [
-        {
-          "title": "Six catalysts contributing to Nvidia's latest stock rally",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/six-catalysts-contributing-to-nvidias-latest-stock-rally-144510412.html"
-        },
-        {
-          "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
-        },
-        {
-          "title": "Wall St set to open higher as megacaps, AI stocks fuel year-end rally hopes",
-          "publisher": "Reuters",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html"
-        }
-      ],
-      "etfUs": [
-        "ROBO"
-      ],
-      "etfKr": [
-        "KODEX K-로봇액티브"
-      ],
-      "stocksUs": [
-        "테슬라(TSLA)",
-        "인튜이티브서지컬(ISRG)"
-      ],
-      "stocksKr": [
-        "레인보우로보틱스",
-        "두산로보틱스"
-      ],
-      "strategy": "개별 로봇주의 실적 변동성이 큰 만큼 로봇 액티브 ETF나 대장주 중심으로 비중을 조절하세요.",
-      "risk": "미 국채 금리 상승 압력이 재부각될 경우 성장주 밸류에이션 부담이 커질 수 있습니다."
-    },
-    {
       "id": "ai-semi",
       "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
       "markets": [
@@ -531,11 +490,11 @@
       "styles": [
         "earnings"
       ],
-      "score": 86,
-      "avg1d": 0.1,
-      "avg5d": 9.41,
-      "summary": "바스켓 평균 1일 +0.10% · 5일 +9.41% (SOXX(-2.25%), AVGO(+0.92%), 000660.KS(+1.63%))",
-      "catalyst": "주요 지표 흐름: SOXX(-2.25%), AVGO(+0.92%), 000660.KS(+1.63%). 최신 관련 이슈: Oracle stock rises on AI trade optimism, US government data initiative",
+      "score": 91,
+      "avg1d": 1.02,
+      "avg5d": 10.44,
+      "summary": "바스켓 평균 1일 +1.02% · 5일 +10.44% (SOXX(-0.83%), AVGO(+2.27%), 000660.KS(+1.63%))",
+      "catalyst": "주요 지표 흐름: SOXX(-0.83%), AVGO(+2.27%), 000660.KS(+1.63%). 최신 관련 이슈: Oracle stock rises on AI trade optimism, US government data initiative",
       "news": [
         {
           "title": "Oracle stock rises on AI trade optimism, US government data initiative",
@@ -548,9 +507,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html"
         },
         {
-          "title": "‘As NVIDIA Goes, Goes the Market,’ Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan",
+          "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/21/as-nvidia-goes-goes-the-market-says-suze-orman-nvda-stock-surged-11-last-week-as-bernstein-touted-its-chip-rental-plan/"
+          "url": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/"
         }
       ],
       "etfUs": [
@@ -573,6 +532,56 @@
       "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
     },
     {
+      "id": "robot-kosdaq",
+      "name": "코스닥 소부장 & 로봇 주도주",
+      "markets": [
+        "kr",
+        "us"
+      ],
+      "styles": [
+        "momentum",
+        "earnings"
+      ],
+      "score": 87,
+      "avg1d": 1.56,
+      "avg5d": 6.61,
+      "summary": "바스켓 평균 1일 +1.56% · 5일 +6.61% (ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(+3.23%))",
+      "catalyst": "주요 지표 흐름: ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(+3.23%). 최신 관련 이슈: SpaceX launches Starship 16 following fuel leak delay",
+      "news": [
+        {
+          "title": "SpaceX launches Starship 16 following fuel leak delay",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html"
+        },
+        {
+          "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/"
+        },
+        {
+          "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES"
+        }
+      ],
+      "etfUs": [
+        "ROBO"
+      ],
+      "etfKr": [
+        "KODEX K-로봇액티브"
+      ],
+      "stocksUs": [
+        "테슬라(TSLA)",
+        "인튜이티브서지컬(ISRG)"
+      ],
+      "stocksKr": [
+        "레인보우로보틱스",
+        "두산로보틱스"
+      ],
+      "strategy": "개별 로봇주의 실적 변동성이 큰 만큼 로봇 액티브 ETF나 대장주 중심으로 비중을 조절하세요.",
+      "risk": "미 국채 금리 상승 압력이 재부각될 경우 성장주 밸류에이션 부담이 커질 수 있습니다."
+    },
+    {
       "id": "airline-oil",
       "name": "항공·운송 & 유가 하락 수혜주",
       "markets": [
@@ -583,25 +592,25 @@
         "macro"
       ],
       "score": 66,
-      "avg1d": 0.28,
-      "avg5d": -4.62,
-      "summary": "바스켓 평균 1일 +0.28% · 5일 -4.62% (JETS(+0.14%), DAL(+0.36%), 003490.KS(+0.34%))",
-      "catalyst": "주요 지표 흐름: JETS(+0.14%), DAL(+0.36%), 003490.KS(+0.34%). 최신 관련 이슈: Should You Invest in the U.S. Global Jets ETF (JETS)?",
+      "avg1d": 0.36,
+      "avg5d": -4.54,
+      "summary": "바스켓 평균 1일 +0.36% · 5일 -4.54% (JETS(+0.07%), DAL(+0.68%), 003490.KS(+0.34%))",
+      "catalyst": "주요 지표 흐름: JETS(+0.07%), DAL(+0.68%), 003490.KS(+0.34%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
+        {
+          "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21"
+        },
+        {
+          "title": "Southwest's Last Christmas Storm Cost About $1.3 Billion",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/luv/articles/636967/a-christmas-travel-storm-is-due-the-last-one-cost-southwest-1-3-billion/2026-12-21"
+        },
         {
           "title": "Should You Invest in the U.S. Global Jets ETF (JETS)?",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/invest-u-global-jets-etf-102003598.html"
-        },
-        {
-          "title": "Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/lmt/articles/634444/can-the-russia-ukraine-war-end-in-2027-watch-oil-at-101-not-the-talks/2026-12-14"
-        },
-        {
-          "title": "Airlines Stocks Get a Holiday Surprise",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/airlines-stocks-oil-prices-holiday-surprise-6a75c73d?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "etfUs": [
