@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.22 15:39 KST",
-  "usdKrw": 1340.93,
+  "updatedAt": "2026.12.22 23:58 KST",
+  "usdKrw": 1338.18,
   "macro": [
     {
       "label": "KOSPI",
@@ -19,58 +19,58 @@
     {
       "label": "S&P 500",
       "region": "US",
-      "value": "7,348.54",
-      "change": "+0.65%",
-      "type": "up"
+      "value": "7,306.13",
+      "change": "-0.59%",
+      "type": "down"
     },
     {
       "label": "NASDAQ",
       "region": "US",
-      "value": "25,015.19",
-      "change": "+0.51%",
-      "type": "up"
+      "value": "24,718.02",
+      "change": "-1.20%",
+      "type": "down"
     },
     {
       "label": "미국채 10년물",
       "region": "MACRO",
-      "value": "5.0100%",
-      "change": "+0.62%",
-      "type": "up"
+      "value": "5.0070%",
+      "change": "-0.06%",
+      "type": "down"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,340.93원",
-      "change": "-0.11%",
+      "value": "1,338.18원",
+      "change": "-0.31%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,616.00",
-      "change": "-0.55%",
+      "value": "$3,630.90",
+      "change": "-0.14%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$41.88",
-      "change": "-0.11%",
+      "value": "$41.74",
+      "change": "-0.43%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.49",
-      "change": "+1.28%",
+      "value": "$5.47",
+      "change": "+0.94%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$81.39",
-      "change": "-0.67%",
-      "type": "down"
+      "value": "$84.03",
+      "change": "+2.55%",
+      "type": "up"
     }
   ],
   "quotes": [
@@ -160,72 +160,72 @@
       "name": "브로드컴 (AVGO)",
       "market": "US",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 399.99,
-      "krwPrice": 536359,
-      "changePct": 2.47
+      "nativePrice": 383.48,
+      "krwPrice": 513159,
+      "changePct": -4.08
     },
     {
       "id": "MU",
       "name": "마이크론 (MU)",
       "market": "US",
       "sector": "AI 메모리·HBM",
-      "nativePrice": 800.83,
-      "krwPrice": 1073857,
-      "changePct": -0.69
+      "nativePrice": 764.59,
+      "krwPrice": 1023166,
+      "changePct": -4.43
     },
     {
       "id": "QCOM",
       "name": "퀄컴 (QCOM)",
       "market": "US",
       "sector": "온디바이스 AI",
-      "nativePrice": 165.24,
-      "krwPrice": 221575,
-      "changePct": -2.14
+      "nativePrice": 158.75,
+      "krwPrice": 212436,
+      "changePct": -3.88
     },
     {
       "id": "ARM",
       "name": "ARM (ARM)",
       "market": "US",
       "sector": "AI 칩 설계",
-      "nativePrice": 197.21,
-      "krwPrice": 264445,
-      "changePct": 1.0
+      "nativePrice": 184.9,
+      "krwPrice": 247429,
+      "changePct": -6.24
     },
     {
       "id": "DAL",
       "name": "델타항공 (DAL)",
       "market": "US",
       "sector": "항공·유가 수혜",
-      "nativePrice": 82.21,
-      "krwPrice": 110231,
-      "changePct": 0.68
+      "nativePrice": 80.81,
+      "krwPrice": 108138,
+      "changePct": -1.7
     },
     {
       "id": "TSLA",
       "name": "테슬라 (TSLA)",
       "market": "US",
       "sector": "로봇·자율주행",
-      "nativePrice": 391.4,
-      "krwPrice": 524840,
-      "changePct": -0.49
+      "nativePrice": 388.56,
+      "krwPrice": 519963,
+      "changePct": -0.76
     },
     {
       "id": "SOXX",
       "name": "SOXX (미 반도체 ETF)",
       "market": "US",
       "sector": "반도체 ETF",
-      "nativePrice": 147.5,
-      "krwPrice": 197787,
-      "changePct": -0.83
+      "nativePrice": 139.19,
+      "krwPrice": 186261,
+      "changePct": -5.65
     },
     {
       "id": "JETS",
       "name": "JETS (미 항공 ETF)",
       "market": "US",
       "sector": "항공 ETF",
-      "nativePrice": 27.99,
-      "krwPrice": 37533,
-      "changePct": 0.07
+      "nativePrice": 27.57,
+      "krwPrice": 36894,
+      "changePct": -1.54
     }
   ],
   "history": [
@@ -444,60 +444,18 @@
       "nasdaq": 25015.19,
       "usdKrw": 1340.93,
       "wti": 81.39
+    },
+    {
+      "time": "12/22 23:58",
+      "kospi": 5167.21,
+      "kosdaq": 744.09,
+      "sp500": 7306.13,
+      "nasdaq": 24718.02,
+      "usdKrw": 1338.18,
+      "wti": 84.03
     }
   ],
   "sectors": [
-    {
-      "id": "ai-semi",
-      "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
-      "markets": [
-        "kr",
-        "us"
-      ],
-      "styles": [
-        "earnings"
-      ],
-      "score": 79,
-      "avg1d": -1.32,
-      "avg5d": 7.84,
-      "summary": "바스켓 평균 1일 -1.32% · 5일 +7.84% (SOXX(-0.83%), AVGO(+2.47%), 000660.KS(-5.61%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.83%), AVGO(+2.47%), 000660.KS(-5.61%). 최신 관련 이슈: Oracle stock rises on AI trade optimism, US government data initiative",
-      "news": [
-        {
-          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html"
-        },
-        {
-          "title": "Is Broadcom a Millionaire-Maker Stock?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/"
-        },
-        {
-          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
-        }
-      ],
-      "etfUs": [
-        "SOXX",
-        "SMH"
-      ],
-      "etfKr": [
-        "TIGER AI반도체핵심공정"
-      ],
-      "stocksUs": [
-        "브로드컴(AVGO)",
-        "마이크론(MU)"
-      ],
-      "stocksKr": [
-        "SK하이닉스",
-        "삼성전자",
-        "가온칩스"
-      ],
-      "strategy": "단기 변동성을 감안해 시초가 급등 추격보다는 장중 눌림목 구간에서 분할 매수로 접근하세요.",
-      "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
-    },
     {
       "id": "npu-ondevice",
       "name": "국산 AI 반도체(NPU) & 온디바이스 AI",
@@ -508,26 +466,26 @@
       "styles": [
         "momentum"
       ],
-      "score": 77,
-      "avg1d": -2.02,
-      "avg5d": 7.87,
-      "summary": "바스켓 평균 1일 -2.02% · 5일 +7.87% (QCOM(-2.14%), ARM(+1.00%), 005930.KS(-3.77%), 399720.KQ(-3.16%))",
-      "catalyst": "주요 지표 흐름: QCOM(-2.14%), ARM(+1.00%), 005930.KS(-3.77%), 399720.KQ(-3.16%). 최신 관련 이슈: 2 Tech Stocks to Buy in December and Hold for 10 Years",
+      "score": 68,
+      "avg1d": -4.26,
+      "avg5d": 7.1,
+      "summary": "바스켓 평균 1일 -4.26% · 5일 +7.10% (QCOM(-3.88%), ARM(-6.24%), 005930.KS(-3.77%), 399720.KQ(-3.16%))",
+      "catalyst": "주요 지표 흐름: QCOM(-3.88%), ARM(-6.24%), 005930.KS(-3.77%), 399720.KQ(-3.16%). 최신 관련 이슈: Qualcomm (QCOM) Is Becoming A Key AI Chip Vendor For Robotics And Autonomy",
       "news": [
         {
-          "title": "2 Tech Stocks to Buy in December and Hold for 10 Years",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/2-tech-stocks-buy-december-hold-for-10-years/"
+          "title": "Qualcomm (QCOM) Is Becoming A Key AI Chip Vendor For Robotics And Autonomy",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-becoming-key-ai-121021571.html"
         },
         {
-          "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/"
+          "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+          "publisher": "MT Newswires",
+          "url": "https://finance.yahoo.com/technology/articles/semiconductor-chip-shares-slide-us-105100190.html"
         },
         {
-          "title": "Memory Prices Caused “Demand Destruction on the Consumer Side.” Micron’s Pricing Power Just Hit Its First Wall",
+          "title": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/memory-prices-caused-demand-destruction-on-the-consumer-side-microns-pricing-power-just-hit-its-first-wall?ref=yahoofinance&tlnk=yf-261221-mppq9rx2"
+          "url": "https://www.tikr.com/blog/trump-calls-taiwans-chips-made-in-china-tsmcs-288-billion-us-build-is-its-answer?ref=yahoofinance&tlnk=yf-261222-q52x24gg"
         }
       ],
       "etfUs": [
@@ -560,26 +518,26 @@
         "momentum",
         "earnings"
       ],
-      "score": 74,
-      "avg1d": -1.22,
-      "avg5d": 4.43,
-      "summary": "바스켓 평균 1일 -1.22% · 5일 +4.43% (ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(-5.11%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(-5.11%). 최신 관련 이슈: Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+      "score": 66,
+      "avg1d": -2.63,
+      "avg5d": 2.42,
+      "summary": "바스켓 평균 1일 -2.63% · 5일 +2.42% (ROBO(-2.02%), TSLA(-0.76%), 277810.KQ(-5.11%))",
+      "catalyst": "주요 지표 흐름: ROBO(-2.02%), TSLA(-0.76%), 277810.KQ(-5.11%). 최신 관련 이슈: The 3 events that shaped Tesla in 2026",
       "news": [
         {
-          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
+          "title": "The 3 events that shaped Tesla in 2026",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html"
         },
         {
-          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
+          "title": "Tesla: 3 wild events that defined an eventful 2026",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html"
         },
         {
-          "title": "See The Metropolitan, the redevelopment of Metrocenter",
-          "publisher": "AZCentral | The Arizona Republic",
-          "url": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/"
+          "title": "Could 2026 be the year for a Santa Claus Rally?",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html"
         }
       ],
       "etfUs": [
@@ -600,6 +558,57 @@
       "risk": "미 국채 금리 상승 압력이 재부각될 경우 성장주 밸류에이션 부담이 커질 수 있습니다."
     },
     {
+      "id": "ai-semi",
+      "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
+      "markets": [
+        "kr",
+        "us"
+      ],
+      "styles": [
+        "earnings"
+      ],
+      "score": 63,
+      "avg1d": -5.11,
+      "avg5d": 5.65,
+      "summary": "바스켓 평균 1일 -5.11% · 5일 +5.65% (SOXX(-5.65%), AVGO(-4.08%), 000660.KS(-5.61%))",
+      "catalyst": "주요 지표 흐름: SOXX(-5.65%), AVGO(-4.08%), 000660.KS(-5.61%). 최신 관련 이슈: Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+      "news": [
+        {
+          "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
+        },
+        {
+          "title": "‘A Damaged Jensen Is Better Than the Alternative,’ Says Dan Ives. NVIDIA Just Fell 5%. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/a-damaged-jensen-is-better-than-the-alternative-says-dan-ives-nvidia-just-fell-5-heres-what-it-means-for-a-65-year-old-with-200000-in-nvidia/"
+        },
+        {
+          "title": "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/broadcom-vs-amd-cathie-wood-bought-one-and-sold-half-the-other/"
+        }
+      ],
+      "etfUs": [
+        "SOXX",
+        "SMH"
+      ],
+      "etfKr": [
+        "TIGER AI반도체핵심공정"
+      ],
+      "stocksUs": [
+        "브로드컴(AVGO)",
+        "마이크론(MU)"
+      ],
+      "stocksKr": [
+        "SK하이닉스",
+        "삼성전자",
+        "가온칩스"
+      ],
+      "strategy": "단기 변동성을 감안해 시초가 급등 추격보다는 장중 눌림목 구간에서 분할 매수로 접근하세요.",
+      "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
+    },
+    {
       "id": "airline-oil",
       "name": "항공·운송 & 유가 하락 수혜주",
       "markets": [
@@ -609,11 +618,11 @@
       "styles": [
         "macro"
       ],
-      "score": 64,
-      "avg1d": 0.19,
-      "avg5d": -6.07,
-      "summary": "바스켓 평균 1일 +0.19% · 5일 -6.07% (JETS(+0.07%), DAL(+0.68%), 003490.KS(-0.17%))",
-      "catalyst": "주요 지표 흐름: JETS(+0.07%), DAL(+0.68%), 003490.KS(-0.17%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
+      "score": 61,
+      "avg1d": -1.14,
+      "avg5d": -4.53,
+      "summary": "바스켓 평균 1일 -1.14% · 5일 -4.53% (JETS(-1.54%), DAL(-1.70%), 003490.KS(-0.17%))",
+      "catalyst": "주요 지표 흐름: JETS(-1.54%), DAL(-1.70%), 003490.KS(-0.17%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
         {
           "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
