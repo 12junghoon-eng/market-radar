@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026.12.22 06:43 KST",
-  "usdKrw": 1333.45,
+  "updatedAt": "2026.12.22 12:22 KST",
+  "usdKrw": 1337.58,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,281.99",
-      "change": "+2.49%",
-      "type": "up"
+      "value": "5,199.42",
+      "change": "-1.72%",
+      "type": "down"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "757.13",
-      "change": "+1.84%",
-      "type": "up"
+      "value": "747.72",
+      "change": "-1.51%",
+      "type": "down"
     },
     {
       "label": "S&P 500",
@@ -40,36 +40,36 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,333.45원",
-      "change": "-0.40%",
+      "value": "1,337.58원",
+      "change": "-0.36%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,634.00",
-      "change": "-1.19%",
+      "value": "$3,633.10",
+      "change": "-1.22%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.17",
-      "change": "-1.35%",
+      "value": "$42.06",
+      "change": "-1.59%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
       "value": "$5.49",
-      "change": "+2.06%",
+      "change": "+2.03%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$81.80",
-      "change": "+0.68%",
+      "value": "$81.48",
+      "change": "+0.28%",
       "type": "up"
     }
   ],
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1245000.0,
-      "krwPrice": 1245000,
-      "changePct": 1.63
+      "nativePrice": 1194000.0,
+      "krwPrice": 1194000,
+      "changePct": -4.25
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 185700.0,
-      "krwPrice": 185700,
-      "changePct": 4.27
+      "nativePrice": 180600.0,
+      "krwPrice": 180600,
+      "changePct": -2.69
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 36450.0,
-      "krwPrice": 36450,
-      "changePct": -0.14
+      "nativePrice": 35600.0,
+      "krwPrice": 35600,
+      "changePct": -2.2
     },
     {
       "id": "346010.KQ",
@@ -115,45 +115,45 @@
       "name": "대한항공",
       "market": "KR",
       "sector": "항공·유가 수혜",
-      "nativePrice": 29600.0,
-      "krwPrice": 29600,
-      "changePct": 0.34
+      "nativePrice": 29350.0,
+      "krwPrice": 29350,
+      "changePct": -1.01
     },
     {
       "id": "277810.KQ",
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 544000.0,
-      "krwPrice": 544000,
-      "changePct": 3.23
+      "nativePrice": 523000.0,
+      "krwPrice": 523000,
+      "changePct": -4.56
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 58100.0,
-      "krwPrice": 58100,
-      "changePct": 3.57
+      "nativePrice": 57400.0,
+      "krwPrice": 57400,
+      "changePct": -1.2
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 19440.0,
-      "krwPrice": 19440,
-      "changePct": 2.18
+      "nativePrice": 18600.0,
+      "krwPrice": 18600,
+      "changePct": -4.49
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 29480.0,
-      "krwPrice": 29480,
-      "changePct": 3.15
+      "nativePrice": 29190.0,
+      "krwPrice": 29190,
+      "changePct": -1.95
     },
     {
       "id": "AVGO",
@@ -161,8 +161,8 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 399.91,
-      "krwPrice": 533260,
-      "changePct": 2.27
+      "krwPrice": 534912,
+      "changePct": 2.45
     },
     {
       "id": "MU",
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 800.83,
-      "krwPrice": 1067867,
+      "krwPrice": 1071174,
       "changePct": -0.69
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 165.24,
-      "krwPrice": 220339,
+      "krwPrice": 221022,
       "changePct": -2.14
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 197.21,
-      "krwPrice": 262970,
+      "krwPrice": 263784,
       "changePct": 1.0
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 82.21,
-      "krwPrice": 109616,
+      "krwPrice": 109956,
       "changePct": 0.68
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 391.4,
-      "krwPrice": 521912,
+      "krwPrice": 523529,
       "changePct": -0.49
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 147.51,
-      "krwPrice": 196691,
+      "krwPrice": 197300,
       "changePct": -0.83
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.99,
-      "krwPrice": 37323,
+      "krwPrice": 37439,
       "changePct": 0.07
     }
   ],
@@ -426,9 +426,69 @@
       "nasdaq": 25015.19,
       "usdKrw": 1333.45,
       "wti": 81.8
+    },
+    {
+      "time": "12/22 12:22",
+      "kospi": 5199.42,
+      "kosdaq": 747.72,
+      "sp500": 7348.54,
+      "nasdaq": 25015.19,
+      "usdKrw": 1337.58,
+      "wti": 81.48
     }
   ],
   "sectors": [
+    {
+      "id": "ai-semi",
+      "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
+      "markets": [
+        "kr",
+        "us"
+      ],
+      "styles": [
+        "earnings"
+      ],
+      "score": 81,
+      "avg1d": -0.88,
+      "avg5d": 8.3,
+      "summary": "바스켓 평균 1일 -0.88% · 5일 +8.30% (SOXX(-0.83%), AVGO(+2.45%), 000660.KS(-4.25%))",
+      "catalyst": "주요 지표 흐름: SOXX(-0.83%), AVGO(+2.45%), 000660.KS(-4.25%). 최신 관련 이슈: Oracle stock rises on AI trade optimism, US government data initiative",
+      "news": [
+        {
+          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html"
+        },
+        {
+          "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html"
+        },
+        {
+          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
+        }
+      ],
+      "etfUs": [
+        "SOXX",
+        "SMH"
+      ],
+      "etfKr": [
+        "TIGER AI반도체핵심공정"
+      ],
+      "stocksUs": [
+        "브로드컴(AVGO)",
+        "마이크론(MU)"
+      ],
+      "stocksKr": [
+        "SK하이닉스",
+        "삼성전자",
+        "가온칩스"
+      ],
+      "strategy": "단기 변동성을 감안해 시초가 급등 추격보다는 장중 눌림목 구간에서 분할 매수로 접근하세요.",
+      "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
+    },
     {
       "id": "npu-ondevice",
       "name": "국산 AI 반도체(NPU) & 온디바이스 AI",
@@ -439,11 +499,11 @@
       "styles": [
         "momentum"
       ],
-      "score": 92,
-      "avg1d": 0.75,
-      "avg5d": 11.71,
-      "summary": "바스켓 평균 1일 +0.75% · 5일 +11.71% (QCOM(-2.14%), ARM(+1.00%), 005930.KS(+4.27%), 399720.KQ(-0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(-2.14%), ARM(+1.00%), 005930.KS(+4.27%), 399720.KQ(-0.14%). 최신 관련 이슈: 2 Tech Stocks to Buy in December and Hold for 10 Years",
+      "score": 79,
+      "avg1d": -1.51,
+      "avg5d": 8.4,
+      "summary": "바스켓 평균 1일 -1.51% · 5일 +8.40% (QCOM(-2.14%), ARM(+1.00%), 005930.KS(-2.69%), 399720.KQ(-2.20%))",
+      "catalyst": "주요 지표 흐름: QCOM(-2.14%), ARM(+1.00%), 005930.KS(-2.69%), 399720.KQ(-2.20%). 최신 관련 이슈: 2 Tech Stocks to Buy in December and Hold for 10 Years",
       "news": [
         {
           "title": "2 Tech Stocks to Buy in December and Hold for 10 Years",
@@ -481,57 +541,6 @@
       "risk": "뉴스 재료 노출 직후 급등한 소형 테마주는 차익 실현 매물이 빠르게 출회될 위험이 있습니다."
     },
     {
-      "id": "ai-semi",
-      "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
-      "markets": [
-        "kr",
-        "us"
-      ],
-      "styles": [
-        "earnings"
-      ],
-      "score": 91,
-      "avg1d": 1.02,
-      "avg5d": 10.44,
-      "summary": "바스켓 평균 1일 +1.02% · 5일 +10.44% (SOXX(-0.83%), AVGO(+2.27%), 000660.KS(+1.63%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.83%), AVGO(+2.27%), 000660.KS(+1.63%). 최신 관련 이슈: Oracle stock rises on AI trade optimism, US government data initiative",
-      "news": [
-        {
-          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html"
-        },
-        {
-          "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html"
-        },
-        {
-          "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/"
-        }
-      ],
-      "etfUs": [
-        "SOXX",
-        "SMH"
-      ],
-      "etfKr": [
-        "TIGER AI반도체핵심공정"
-      ],
-      "stocksUs": [
-        "브로드컴(AVGO)",
-        "마이크론(MU)"
-      ],
-      "stocksKr": [
-        "SK하이닉스",
-        "삼성전자",
-        "가온칩스"
-      ],
-      "strategy": "단기 변동성을 감안해 시초가 급등 추격보다는 장중 눌림목 구간에서 분할 매수로 접근하세요.",
-      "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
-    },
-    {
       "id": "robot-kosdaq",
       "name": "코스닥 소부장 & 로봇 주도주",
       "markets": [
@@ -542,26 +551,26 @@
         "momentum",
         "earnings"
       ],
-      "score": 87,
-      "avg1d": 1.56,
-      "avg5d": 6.61,
-      "summary": "바스켓 평균 1일 +1.56% · 5일 +6.61% (ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(+3.23%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(+3.23%). 최신 관련 이슈: SpaceX launches Starship 16 following fuel leak delay",
+      "score": 75,
+      "avg1d": -1.04,
+      "avg5d": 4.61,
+      "summary": "바스켓 평균 1일 -1.04% · 5일 +4.61% (ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(-4.56%))",
+      "catalyst": "주요 지표 흐름: ROBO(+1.94%), TSLA(-0.49%), 277810.KQ(-4.56%). 최신 관련 이슈: Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
       "news": [
         {
-          "title": "SpaceX launches Starship 16 following fuel leak delay",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html"
-        },
-        {
-          "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/"
+          "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
         },
         {
-          "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES"
+          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
+        },
+        {
+          "title": "See The Metropolitan, the redevelopment of Metrocenter",
+          "publisher": "AZCentral | The Arizona Republic",
+          "url": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/"
         }
       ],
       "etfUs": [
@@ -591,11 +600,11 @@
       "styles": [
         "macro"
       ],
-      "score": 66,
-      "avg1d": 0.36,
-      "avg5d": -4.54,
-      "summary": "바스켓 평균 1일 +0.36% · 5일 -4.54% (JETS(+0.07%), DAL(+0.68%), 003490.KS(+0.34%))",
-      "catalyst": "주요 지표 흐름: JETS(+0.07%), DAL(+0.68%), 003490.KS(+0.34%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
+      "score": 62,
+      "avg1d": -0.09,
+      "avg5d": -6.33,
+      "summary": "바스켓 평균 1일 -0.09% · 5일 -6.33% (JETS(+0.07%), DAL(+0.68%), 003490.KS(-1.01%))",
+      "catalyst": "주요 지표 흐름: JETS(+0.07%), DAL(+0.68%), 003490.KS(-1.01%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
         {
           "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
