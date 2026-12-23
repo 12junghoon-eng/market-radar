@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026.12.23 04:57 KST",
-  "usdKrw": 1337.17,
+  "updatedAt": "2026.12.23 09:34 KST",
+  "usdKrw": 1339.24,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,167.21",
-      "change": "+0.32%",
-      "type": "up"
+      "value": "5,279.93",
+      "change": "-0.20%",
+      "type": "down"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "744.09",
-      "change": "-0.38%",
+      "value": "741.86",
+      "change": "-2.28%",
       "type": "down"
     },
     {
       "label": "S&P 500",
       "region": "US",
-      "value": "7,302.95",
-      "change": "-0.63%",
-      "type": "down"
+      "value": "7,315.88",
+      "change": "+0.20%",
+      "type": "up"
     },
     {
       "label": "NASDAQ",
       "region": "US",
-      "value": "24,683.54",
-      "change": "-1.33%",
+      "value": "24,742.16",
+      "change": "-1.10%",
       "type": "down"
     },
     {
       "label": "미국채 10년물",
       "region": "MACRO",
-      "value": "5.0160%",
-      "change": "+0.12%",
+      "value": "5.0110%",
+      "change": "+0.02%",
       "type": "up"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,337.17원",
-      "change": "-0.39%",
-      "type": "down"
+      "value": "1,339.24원",
+      "change": "+0.58%",
+      "type": "up"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,612.90",
-      "change": "-0.63%",
+      "value": "$3,615.70",
+      "change": "-0.56%",
       "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$41.56",
-      "change": "-0.86%",
+      "value": "$41.72",
+      "change": "-0.50%",
       "type": "down"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.47",
-      "change": "+1.07%",
+      "value": "$5.49",
+      "change": "+1.34%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$84.32",
-      "change": "+2.90%",
+      "value": "$84.26",
+      "change": "+2.83%",
       "type": "up"
     }
   ],
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1177000.0,
-      "krwPrice": 1177000,
-      "changePct": -3.92
+      "nativePrice": 1210000.0,
+      "krwPrice": 1210000,
+      "changePct": 2.37
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 178600.0,
-      "krwPrice": 178600,
-      "changePct": 0.28
+      "nativePrice": 184300.0,
+      "krwPrice": 184300,
+      "changePct": 3.02
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 35250.0,
-      "krwPrice": 35250,
-      "changePct": -3.42
+      "nativePrice": 35150.0,
+      "krwPrice": 35150,
+      "changePct": 0.0
     },
     {
       "id": "346010.KQ",
@@ -115,108 +115,108 @@
       "name": "대한항공",
       "market": "KR",
       "sector": "항공·유가 수혜",
-      "nativePrice": 29600.0,
-      "krwPrice": 29600,
-      "changePct": 0.34
+      "nativePrice": 29550.0,
+      "krwPrice": 29550,
+      "changePct": -0.84
     },
     {
       "id": "277810.KQ",
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 520000.0,
-      "krwPrice": 520000,
-      "changePct": -1.33
+      "nativePrice": 530000.0,
+      "krwPrice": 530000,
+      "changePct": 1.53
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 57200.0,
-      "krwPrice": 57200,
-      "changePct": 1.96
+      "nativePrice": 57700.0,
+      "krwPrice": 57700,
+      "changePct": 1.05
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 18350.0,
-      "krwPrice": 18350,
-      "changePct": -5.78
+      "nativePrice": 18445.0,
+      "krwPrice": 18445,
+      "changePct": 0.9
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 29115.0,
-      "krwPrice": 29115,
-      "changePct": -2.2
+      "nativePrice": 29280.0,
+      "krwPrice": 29280,
+      "changePct": 0.79
     },
     {
       "id": "AVGO",
       "name": "브로드컴 (AVGO)",
       "market": "US",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 387.28,
-      "krwPrice": 517859,
-      "changePct": -3.13
+      "nativePrice": 388.83,
+      "krwPrice": 520737,
+      "changePct": -2.74
     },
     {
       "id": "MU",
       "name": "마이크론 (MU)",
       "market": "US",
       "sector": "AI 메모리·HBM",
-      "nativePrice": 767.5,
-      "krwPrice": 1026278,
-      "changePct": -4.06
+      "nativePrice": 773.92,
+      "krwPrice": 1036465,
+      "changePct": -3.26
     },
     {
       "id": "QCOM",
       "name": "퀄컴 (QCOM)",
       "market": "US",
       "sector": "온디바이스 AI",
-      "nativePrice": 161.75,
-      "krwPrice": 216287,
-      "changePct": -2.06
+      "nativePrice": 161.79,
+      "krwPrice": 216676,
+      "changePct": -2.03
     },
     {
       "id": "ARM",
       "name": "ARM (ARM)",
       "market": "US",
       "sector": "AI 칩 설계",
-      "nativePrice": 187.07,
-      "krwPrice": 250138,
-      "changePct": -5.14
+      "nativePrice": 187.35,
+      "krwPrice": 250907,
+      "changePct": -4.99
     },
     {
       "id": "DAL",
       "name": "델타항공 (DAL)",
       "market": "US",
       "sector": "항공·유가 수혜",
-      "nativePrice": 82.39,
-      "krwPrice": 110169,
-      "changePct": 0.22
+      "nativePrice": 82.3,
+      "krwPrice": 110219,
+      "changePct": 0.11
     },
     {
       "id": "TSLA",
       "name": "테슬라 (TSLA)",
       "market": "US",
       "sector": "로봇·자율주행",
-      "nativePrice": 391.95,
-      "krwPrice": 524110,
-      "changePct": 0.11
+      "nativePrice": 392.35,
+      "krwPrice": 525451,
+      "changePct": 0.21
     },
     {
       "id": "SOXX",
       "name": "SOXX (미 반도체 ETF)",
       "market": "US",
       "sector": "반도체 ETF",
-      "nativePrice": 140.15,
-      "krwPrice": 187411,
-      "changePct": -4.99
+      "nativePrice": 140.78,
+      "krwPrice": 188538,
+      "changePct": -4.57
     },
     {
       "id": "JETS",
@@ -224,8 +224,8 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.75,
-      "krwPrice": 37113,
-      "changePct": -0.88
+      "krwPrice": 37157,
+      "changePct": -0.91
     }
   ],
   "history": [
@@ -462,6 +462,15 @@
       "nasdaq": 24683.54,
       "usdKrw": 1337.17,
       "wti": 84.32
+    },
+    {
+      "time": "12/23 09:34",
+      "kospi": 5279.93,
+      "kosdaq": 741.86,
+      "sp500": 7315.88,
+      "nasdaq": 24742.16,
+      "usdKrw": 1339.24,
+      "wti": 84.26
     }
   ],
   "sectors": [
@@ -475,26 +484,26 @@
       "styles": [
         "momentum"
       ],
-      "score": 75,
-      "avg1d": -2.59,
-      "avg5d": 7.97,
-      "summary": "바스켓 평균 1일 -2.59% · 5일 +7.97% (QCOM(-2.06%), ARM(-5.14%), 005930.KS(+0.28%), 399720.KQ(-3.42%))",
-      "catalyst": "주요 지표 흐름: QCOM(-2.06%), ARM(-5.14%), 005930.KS(+0.28%), 399720.KQ(-3.42%). 최신 관련 이슈: Why AMD’s Cash Flow Dropped While Sales Surged",
+      "score": 82,
+      "avg1d": -1.0,
+      "avg5d": 9.11,
+      "summary": "바스켓 평균 1일 -1.00% · 5일 +9.11% (QCOM(-2.03%), ARM(-4.99%), 005930.KS(+3.02%), 399720.KQ(0.00%))",
+      "catalyst": "주요 지표 흐름: QCOM(-2.03%), ARM(-4.99%), 005930.KS(+3.02%), 399720.KQ(0.00%). 최신 관련 이슈: Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
       "news": [
+        {
+          "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-suffers-larger-drop-214505489.html"
+        },
+        {
+          "title": "QUALCOMM (QCOM) Shares Dropped, So What Is Driving Attention Now?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-shares-dropped-driving-211113038.html"
+        },
         {
           "title": "Why AMD’s Cash Flow Dropped While Sales Surged",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/amd/articles/637559/is-a-30-crash-risk-for-amd-stock-real/2026-12-22"
-        },
-        {
-          "title": "Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/etf/2026/12/22/marvell-slides-more-than-9-after-congress-passes-chip-export-control-bill-ftxl-had-3-6-in-the-stock/"
-        },
-        {
-          "title": "Micron Stock Has One Thing Left To Prove",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/mu/articles/637557/micron-stock-has-one-thing-left-to-prove/2026-12-22"
         }
       ],
       "etfUs": [
@@ -517,56 +526,6 @@
       "risk": "뉴스 재료 노출 직후 급등한 소형 테마주는 차익 실현 매물이 빠르게 출회될 위험이 있습니다."
     },
     {
-      "id": "robot-kosdaq",
-      "name": "코스닥 소부장 & 로봇 주도주",
-      "markets": [
-        "kr",
-        "us"
-      ],
-      "styles": [
-        "momentum",
-        "earnings"
-      ],
-      "score": 73,
-      "avg1d": -0.97,
-      "avg5d": 2.85,
-      "summary": "바스켓 평균 1일 -0.97% · 5일 +2.85% (ROBO(-1.70%), TSLA(+0.11%), 277810.KQ(-1.33%))",
-      "catalyst": "주요 지표 흐름: ROBO(-1.70%), TSLA(+0.11%), 277810.KQ(-1.33%). 최신 관련 이슈: The 3 events that shaped Tesla in 2026",
-      "news": [
-        {
-          "title": "The 3 events that shaped Tesla in 2026",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html"
-        },
-        {
-          "title": "Tesla: 3 wild events that defined an eventful 2026",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html"
-        },
-        {
-          "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/22/prediction-these-will-be-spacexs-and-teslas-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/"
-        }
-      ],
-      "etfUs": [
-        "ROBO"
-      ],
-      "etfKr": [
-        "KODEX K-로봇액티브"
-      ],
-      "stocksUs": [
-        "테슬라(TSLA)",
-        "인튜이티브서지컬(ISRG)"
-      ],
-      "stocksKr": [
-        "레인보우로보틱스",
-        "두산로보틱스"
-      ],
-      "strategy": "개별 로봇주의 실적 변동성이 큰 만큼 로봇 액티브 ETF나 대장주 중심으로 비중을 조절하세요.",
-      "risk": "미 국채 금리 상승 압력이 재부각될 경우 성장주 밸류에이션 부담이 커질 수 있습니다."
-    },
-    {
       "id": "ai-semi",
       "name": "AI 반도체 & 주문형 칩(ASIC)·HBM",
       "markets": [
@@ -576,26 +535,26 @@
       "styles": [
         "earnings"
       ],
-      "score": 67,
-      "avg1d": -4.01,
-      "avg5d": 6.26,
-      "summary": "바스켓 평균 1일 -4.01% · 5일 +6.26% (SOXX(-4.99%), AVGO(-3.13%), 000660.KS(-3.92%))",
-      "catalyst": "주요 지표 흐름: SOXX(-4.99%), AVGO(-3.13%), 000660.KS(-3.92%). 최신 관련 이슈: Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+      "score": 79,
+      "avg1d": -1.65,
+      "avg5d": 8.55,
+      "summary": "바스켓 평균 1일 -1.65% · 5일 +8.55% (SOXX(-4.57%), AVGO(-2.74%), 000660.KS(+2.37%))",
+      "catalyst": "주요 지표 흐름: SOXX(-4.57%), AVGO(-2.74%), 000660.KS(+2.37%). 최신 관련 이슈: Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
       "news": [
         {
-          "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
           "publisher": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
         },
         {
-          "title": "Credo Stock's 70% Slide Masks a Bigger AI Story",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/technology/ai/articles/credo-stocks-70-slide-masks-192418506.html"
+          "title": "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
+          "publisher": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-does-broadcom-avgo-rank-233329005.html"
         },
         {
-          "title": "Why AMD’s Cash Flow Dropped While Sales Surged",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/amd/articles/637559/is-a-30-crash-risk-for-amd-stock-real/2026-12-22"
+          "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"
         }
       ],
       "etfUs": [
@@ -618,6 +577,56 @@
       "risk": "미·중 정상회담 및 관세·수출 규제 발언에 따라 반도체 대형주 단기 변동성이 확대될 수 있습니다."
     },
     {
+      "id": "robot-kosdaq",
+      "name": "코스닥 소부장 & 로봇 주도주",
+      "markets": [
+        "kr",
+        "us"
+      ],
+      "styles": [
+        "momentum",
+        "earnings"
+      ],
+      "score": 74,
+      "avg1d": -0.01,
+      "avg5d": 1.13,
+      "summary": "바스켓 평균 1일 -0.01% · 5일 +1.13% (ROBO(-1.78%), TSLA(+0.21%), 277810.KQ(+1.53%))",
+      "catalyst": "주요 지표 흐름: ROBO(-1.78%), TSLA(+0.21%), 277810.KQ(+1.53%). 최신 관련 이슈: The 3 events that shaped Tesla in 2026",
+      "news": [
+        {
+          "title": "The 3 events that shaped Tesla in 2026",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html"
+        },
+        {
+          "title": "Tesla: 3 wild events that defined an eventful 2026",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html"
+        },
+        {
+          "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm"
+        }
+      ],
+      "etfUs": [
+        "ROBO"
+      ],
+      "etfKr": [
+        "KODEX K-로봇액티브"
+      ],
+      "stocksUs": [
+        "테슬라(TSLA)",
+        "인튜이티브서지컬(ISRG)"
+      ],
+      "stocksKr": [
+        "레인보우로보틱스",
+        "두산로보틱스"
+      ],
+      "strategy": "개별 로봇주의 실적 변동성이 큰 만큼 로봇 액티브 ETF나 대장주 중심으로 비중을 조절하세요.",
+      "risk": "미 국채 금리 상승 압력이 재부각될 경우 성장주 밸류에이션 부담이 커질 수 있습니다."
+    },
+    {
       "id": "airline-oil",
       "name": "항공·운송 & 유가 하락 수혜주",
       "markets": [
@@ -627,11 +636,11 @@
       "styles": [
         "macro"
       ],
-      "score": 66,
-      "avg1d": -0.11,
-      "avg5d": -3.67,
-      "summary": "바스켓 평균 1일 -0.11% · 5일 -3.67% (JETS(-0.88%), DAL(+0.22%), 003490.KS(+0.34%))",
-      "catalyst": "주요 지표 흐름: JETS(-0.88%), DAL(+0.22%), 003490.KS(+0.34%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
+      "score": 68,
+      "avg1d": -0.55,
+      "avg5d": -1.41,
+      "summary": "바스켓 평균 1일 -0.55% · 5일 -1.41% (JETS(-0.91%), DAL(+0.11%), 003490.KS(-0.84%))",
+      "catalyst": "주요 지표 흐름: JETS(-0.91%), DAL(+0.11%), 003490.KS(-0.84%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
         {
           "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
