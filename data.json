@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026.12.24 14:57 KST",
-  "usdKrw": 1334.74,
+  "updatedAt": "2026.12.24 22:44 KST",
+  "usdKrw": 1333.42,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,280.31",
-      "change": "+1.09%",
+      "value": "5,262.06",
+      "change": "+0.74%",
       "type": "up"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "738.94",
-      "change": "-0.72%",
+      "value": "738.22",
+      "change": "-0.31%",
       "type": "down"
     },
     {
@@ -34,14 +34,14 @@
       "label": "미국채 10년물",
       "region": "MACRO",
       "value": "5.0280%",
-      "change": "+0.34%",
-      "type": "up"
+      "change": "0.00%",
+      "type": "neutral"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,334.74원",
-      "change": "-0.12%",
+      "value": "1,333.42원",
+      "change": "-0.22%",
       "type": "down"
     },
     {
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1190000.0,
-      "krwPrice": 1190000,
-      "changePct": 1.1
+      "nativePrice": 1183000.0,
+      "krwPrice": 1183000,
+      "changePct": 0.51
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 184900.0,
-      "krwPrice": 184900,
-      "changePct": 2.27
+      "nativePrice": 184600.0,
+      "krwPrice": 184600,
+      "changePct": 2.1
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 34700.0,
-      "krwPrice": 34700,
-      "changePct": 0.14
+      "nativePrice": 34600.0,
+      "krwPrice": 34600,
+      "changePct": -0.14
     },
     {
       "id": "346010.KQ",
@@ -115,45 +115,45 @@
       "name": "대한항공",
       "market": "KR",
       "sector": "항공·유가 수혜",
-      "nativePrice": 29700.0,
-      "krwPrice": 29700,
-      "changePct": -0.34
+      "nativePrice": 29650.0,
+      "krwPrice": 29650,
+      "changePct": -0.5
     },
     {
       "id": "277810.KQ",
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 537000.0,
-      "krwPrice": 537000,
-      "changePct": 2.29
+      "nativePrice": 538000.0,
+      "krwPrice": 538000,
+      "changePct": 2.48
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 57700.0,
-      "krwPrice": 57700,
-      "changePct": -0.35
+      "nativePrice": 57600.0,
+      "krwPrice": 57600,
+      "changePct": -0.52
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 18205.0,
-      "krwPrice": 18205,
-      "changePct": 0.52
+      "nativePrice": 18175.0,
+      "krwPrice": 18175,
+      "changePct": 0.36
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 29740.0,
-      "krwPrice": 29740,
-      "changePct": 3.1
+      "nativePrice": 29690.0,
+      "krwPrice": 29690,
+      "changePct": 2.93
     },
     {
       "id": "AVGO",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 399.36,
-      "krwPrice": 533042,
+      "krwPrice": 532515,
       "changePct": 2.68
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 770.41,
-      "krwPrice": 1028297,
+      "krwPrice": 1027280,
       "changePct": -0.45
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 164.16,
-      "krwPrice": 219118,
+      "krwPrice": 218901,
       "changePct": 1.47
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 187.64,
-      "krwPrice": 250451,
+      "krwPrice": 250203,
       "changePct": 0.27
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 83.61,
-      "krwPrice": 111598,
+      "krwPrice": 111487,
       "changePct": 1.6
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 393.96,
-      "krwPrice": 525834,
+      "krwPrice": 525314,
       "changePct": 0.46
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 143.13,
-      "krwPrice": 191041,
+      "krwPrice": 190852,
       "changePct": 1.79
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.15,
-      "krwPrice": 37566,
+      "krwPrice": 37529,
       "changePct": 1.46
     }
   ],
@@ -516,6 +516,15 @@
       "nasdaq": 25029.79,
       "usdKrw": 1334.74,
       "wti": 80.84
+    },
+    {
+      "time": "12/24 22:44",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7378.14,
+      "nasdaq": 25029.79,
+      "usdKrw": 1333.42,
+      "wti": 80.84
     }
   ],
   "sectors": [
@@ -529,26 +538,26 @@
       "styles": [
         "earnings"
       ],
-      "score": 92,
-      "avg1d": 1.86,
-      "avg5d": 9.0,
-      "summary": "바스켓 평균 1일 +1.86% · 5일 +9.00% (SOXX(+1.79%), AVGO(+2.68%), 000660.KS(+1.10%))",
-      "catalyst": "주요 지표 흐름: SOXX(+1.79%), AVGO(+2.68%), 000660.KS(+1.10%). 최신 관련 이슈: Which cheap chip stocks are winning out",
+      "score": 91,
+      "avg1d": 1.66,
+      "avg5d": 8.8,
+      "summary": "바스켓 평균 1일 +1.66% · 5일 +8.80% (SOXX(+1.79%), AVGO(+2.68%), 000660.KS(+0.51%))",
+      "catalyst": "주요 지표 흐름: SOXX(+1.79%), AVGO(+2.68%), 000660.KS(+0.51%). 최신 관련 이슈: Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
       "news": [
         {
-          "title": "Which cheap chip stocks are winning out",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+          "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/"
         },
         {
-          "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W"
+          "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
         },
         {
-          "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html"
+          "title": "3 Funds With Semiconductor Exposure As AI Memory Costs Rise",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-funds-semiconductor-exposure-ai-120936350.html"
         }
       ],
       "etfUs": [
@@ -581,11 +590,16 @@
         "momentum"
       ],
       "score": 88,
-      "avg1d": 1.04,
-      "avg5d": 8.43,
-      "summary": "바스켓 평균 1일 +1.04% · 5일 +8.43% (QCOM(+1.47%), ARM(+0.27%), 005930.KS(+2.27%), 399720.KQ(+0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(+1.47%), ARM(+0.27%), 005930.KS(+2.27%), 399720.KQ(+0.14%). 최신 관련 이슈: Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+      "avg1d": 0.92,
+      "avg5d": 8.32,
+      "summary": "바스켓 평균 1일 +0.92% · 5일 +8.32% (QCOM(+1.47%), ARM(+0.27%), 005930.KS(+2.10%), 399720.KQ(-0.14%))",
+      "catalyst": "주요 지표 흐름: QCOM(+1.47%), ARM(+0.27%), 005930.KS(+2.10%), 399720.KQ(-0.14%). 최신 관련 이슈: Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
       "news": [
+        {
+          "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/24/qualcomm-pays-more-and-earns-more-nokia-has-the-momentum-which-stock-is-better-for-retirees/"
+        },
         {
           "title": "Qualcomm or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
           "publisher": "TIKR",
@@ -595,11 +609,6 @@
           "title": "Why Did Marvell Stock Fall On Tuesday?",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23"
-        },
-        {
-          "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/qualcomm-keeps-sliding-tigress-financial-sees-76-upside?ref=yahoofinance&tlnk=yf-261223-6w3jvh7f"
         }
       ],
       "etfUs": [
@@ -633,10 +642,10 @@
         "earnings"
       ],
       "score": 83,
-      "avg1d": 1.2,
-      "avg5d": 4.34,
-      "summary": "바스켓 평균 1일 +1.20% · 5일 +4.34% (ROBO(+0.86%), TSLA(+0.46%), 277810.KQ(+2.29%))",
-      "catalyst": "주요 지표 흐름: ROBO(+0.86%), TSLA(+0.46%), 277810.KQ(+2.29%). 최신 관련 이슈: Tesla delivers its first Cybercab to a private owner",
+      "avg1d": 1.26,
+      "avg5d": 4.4,
+      "summary": "바스켓 평균 1일 +1.26% · 5일 +4.40% (ROBO(+0.86%), TSLA(+0.46%), 277810.KQ(+2.48%))",
+      "catalyst": "주요 지표 흐름: ROBO(+0.86%), TSLA(+0.46%), 277810.KQ(+2.48%). 최신 관련 이슈: Tesla delivers its first Cybercab to a private owner",
       "news": [
         {
           "title": "Tesla delivers its first Cybercab to a private owner",
@@ -644,14 +653,14 @@
           "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html"
         },
         {
-          "title": "Tesla delivers first Cybercab to private individual",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+          "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+          "publisher": "Benzinga Prediction Markets",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64428018/tesla-cybercab-polymarket-dispute?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
         },
         {
-          "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+          "title": "Prediction: Tesla Stock Finishes 2027 Near This Level",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/23/rivian-reports-fourth-quarter-deliveries-in-early-january-heres-the-number-that-would-change-my-mind-about-the-stock/"
+          "url": "https://www.fool.com/investing/2026/12/24/prediction-tesla-stock-finishes-2027-near-this-level/"
         }
       ],
       "etfUs": [
@@ -682,10 +691,10 @@
         "macro"
       ],
       "score": 76,
-      "avg1d": 0.91,
-      "avg5d": 0.58,
-      "summary": "바스켓 평균 1일 +0.91% · 5일 +0.58% (JETS(+1.46%), DAL(+1.60%), 003490.KS(-0.34%))",
-      "catalyst": "주요 지표 흐름: JETS(+1.46%), DAL(+1.60%), 003490.KS(-0.34%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
+      "avg1d": 0.85,
+      "avg5d": 0.53,
+      "summary": "바스켓 평균 1일 +0.85% · 5일 +0.53% (JETS(+1.46%), DAL(+1.60%), 003490.KS(-0.50%))",
+      "catalyst": "주요 지표 흐름: JETS(+1.46%), DAL(+1.60%), 003490.KS(-0.50%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
         {
           "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
