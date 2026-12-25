@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.25 14:53 KST",
-  "usdKrw": 1333.27,
+  "updatedAt": "2026.12.25 22:37 KST",
+  "usdKrw": 1342.14,
   "macro": [
     {
       "label": "KOSPI",
@@ -40,9 +40,9 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,333.27원",
-      "change": "-0.22%",
-      "type": "down"
+      "value": "1,342.14원",
+      "change": "+0.44%",
+      "type": "up"
     },
     {
       "label": "국제 금 (Gold)",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 398.35,
-      "krwPrice": 531108,
+      "krwPrice": 534641,
       "changePct": -0.33
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 760.88,
-      "krwPrice": 1014458,
+      "krwPrice": 1021208,
       "changePct": -1.32
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 164.96,
-      "krwPrice": 219936,
+      "krwPrice": 221399,
       "changePct": 0.47
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 184.76,
-      "krwPrice": 246335,
+      "krwPrice": 247974,
       "changePct": -1.51
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 84.37,
-      "krwPrice": 112488,
+      "krwPrice": 113236,
       "changePct": 0.92
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 393.37,
-      "krwPrice": 524468,
+      "krwPrice": 527958,
       "changePct": -0.16
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 141.74,
-      "krwPrice": 188978,
+      "krwPrice": 190235,
       "changePct": -0.97
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.25,
-      "krwPrice": 37665,
+      "krwPrice": 37915,
       "changePct": 0.84
     }
   ],
@@ -552,6 +552,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1333.27,
       "wti": 80.53
+    },
+    {
+      "time": "12/25 22:37",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1342.14,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -570,22 +579,22 @@
       "avg1d": 1.29,
       "avg5d": 4.03,
       "summary": "바스켓 평균 1일 +1.29% · 5일 +4.03% (ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: $10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
       "news": [
         {
-          "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html"
+          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217"
         },
         {
-          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html"
+          "title": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473"
         },
         {
-          "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html"
+          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/"
         }
       ],
       "etfUs": [
@@ -619,22 +628,22 @@
       "avg1d": -0.26,
       "avg5d": 4.94,
       "summary": "바스켓 평균 1일 -0.26% · 5일 +4.94% (SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
       "news": [
         {
-          "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
+          "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/"
         },
         {
-          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+          "title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc"
         },
         {
-          "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-          "publisher": "Reuters",
-          "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html"
+          "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc"
         }
       ],
       "etfUs": [
