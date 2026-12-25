@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.25 04:34 KST",
+  "updatedAt": "2026.12.25 09:21 KST",
   "usdKrw": 1332.99,
   "macro": [
     {
@@ -41,7 +41,7 @@
       "label": "원/달러 환율",
       "region": "FX",
       "value": "1,332.99원",
-      "change": "-0.25%",
+      "change": "-0.24%",
       "type": "down"
     },
     {
@@ -534,6 +534,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1332.99,
       "wti": 80.53
+    },
+    {
+      "time": "12/25 09:21",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1332.99,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -601,22 +610,22 @@
       "avg1d": -0.26,
       "avg5d": 4.94,
       "summary": "바스켓 평균 1일 -0.26% · 5일 +4.94% (SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
       "news": [
         {
-          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html"
+          "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+          "publisher": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
         },
         {
-          "title": "What Next For Coherent Stock After The Jump?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24"
-        },
-        {
-          "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+        },
+        {
+          "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+          "publisher": "Reuters",
+          "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html"
         }
       ],
       "etfUs": [
