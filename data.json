@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.25 09:21 KST",
-  "usdKrw": 1332.99,
+  "updatedAt": "2026.12.25 14:53 KST",
+  "usdKrw": 1333.27,
   "macro": [
     {
       "label": "KOSPI",
@@ -13,7 +13,7 @@
       "label": "KOSDAQ",
       "region": "KR",
       "value": "738.22",
-      "change": "-0.81%",
+      "change": "-0.31%",
       "type": "down"
     },
     {
@@ -40,8 +40,8 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,332.99원",
-      "change": "-0.24%",
+      "value": "1,333.27원",
+      "change": "-0.22%",
       "type": "down"
     },
     {
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 398.35,
-      "krwPrice": 530997,
+      "krwPrice": 531108,
       "changePct": -0.33
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 760.88,
-      "krwPrice": 1014245,
+      "krwPrice": 1014458,
       "changePct": -1.32
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 164.96,
-      "krwPrice": 219890,
+      "krwPrice": 219936,
       "changePct": 0.47
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 184.76,
-      "krwPrice": 246283,
+      "krwPrice": 246335,
       "changePct": -1.51
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 84.37,
-      "krwPrice": 112464,
+      "krwPrice": 112488,
       "changePct": 0.92
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 393.37,
-      "krwPrice": 524358,
+      "krwPrice": 524468,
       "changePct": -0.16
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 141.74,
-      "krwPrice": 188938,
+      "krwPrice": 188978,
       "changePct": -0.97
     },
     {
@@ -224,8 +224,8 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.25,
-      "krwPrice": 37657,
-      "changePct": 0.43
+      "krwPrice": 37665,
+      "changePct": 0.84
     }
   ],
   "history": [
@@ -543,6 +543,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1332.99,
       "wti": 80.53
+    },
+    {
+      "time": "12/25 14:53",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1333.27,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -708,11 +717,11 @@
       "styles": [
         "macro"
       ],
-      "score": 76,
-      "avg1d": 0.28,
-      "avg5d": 2.14,
-      "summary": "바스켓 평균 1일 +0.28% · 5일 +2.14% (JETS(+0.43%), DAL(+0.92%), 003490.KS(-0.50%))",
-      "catalyst": "주요 지표 흐름: JETS(+0.43%), DAL(+0.92%), 003490.KS(-0.50%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
+      "score": 77,
+      "avg1d": 0.42,
+      "avg5d": 2.28,
+      "summary": "바스켓 평균 1일 +0.42% · 5일 +2.28% (JETS(+0.84%), DAL(+0.92%), 003490.KS(-0.50%))",
+      "catalyst": "주요 지표 흐름: JETS(+0.84%), DAL(+0.92%), 003490.KS(-0.50%). 최신 관련 이슈: Anthropic, Inflation And Santa: 3 Things To Watch",
       "news": [
         {
           "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
