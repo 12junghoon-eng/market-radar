@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.26 09:12 KST",
+  "updatedAt": "2026.12.27 03:11 KST",
   "usdKrw": 1332.78,
   "macro": [
     {
@@ -41,7 +41,7 @@
       "label": "원/달러 환율",
       "region": "FX",
       "value": "1,332.78원",
-      "change": "-0.27%",
+      "change": "-0.26%",
       "type": "down"
     },
     {
@@ -579,6 +579,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1332.78,
       "wti": 80.53
+    },
+    {
+      "time": "12/27 03:11",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1332.78,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -597,22 +606,22 @@
       "avg1d": 1.29,
       "avg5d": 4.03,
       "summary": "바스켓 평균 1일 +1.29% · 5일 +4.03% (ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Tesla's new $29,990 car comes with an expensive catch",
+      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
       "news": [
         {
-          "title": "Tesla's new $29,990 car comes with an expensive catch",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions"
+          "title": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
+          "publisher": "Benzinga",
+          "url": "https://finance.yahoo.com/real-estate/articles/robotaxis-major-real-estate-build-170006326.html"
         },
         {
-          "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+          "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+          "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/"
         },
         {
-          "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/"
+          "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+          "publisher": "Washington Post",
+          "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/"
         }
       ],
       "etfUs": [
@@ -646,22 +655,22 @@
       "avg1d": -0.26,
       "avg5d": 4.94,
       "summary": "바스켓 평균 1일 -0.26% · 5일 +4.94% (SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
       "news": [
         {
-          "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html"
-        },
-        {
-          "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html"
-        },
-        {
-          "title": "The 3 Best Stocks to Buy Before the New Year",
+          "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/"
+          "url": "https://www.fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock/"
+        },
+        {
+          "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-semis-are-the-area-that-could-see-more-buybacks-this-year-nvidia-and-broadcom-holders-should-collect?ref=yahoofinance&tlnk=yf-261226-wc7j4496"
+        },
+        {
+          "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/26/if-anthropic-broadcom-both-worth-usd2-trillion-alphabet-stock-is-screaming-buy/"
         }
       ],
       "etfUs": [
@@ -697,8 +706,13 @@
       "avg1d": 0.23,
       "avg5d": 3.5,
       "summary": "바스켓 평균 1일 +0.23% · 5일 +3.50% (QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%). 최신 관련 이슈: Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+      "catalyst": "주요 지표 흐름: QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%). 최신 관련 이슈: Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right",
       "news": [
+        {
+          "title": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/jim-cramer-on-microns-china-slide-it-shouldnt-be-down-its-shrinking-china-share-says-hes-right?ref=yahoofinance&tlnk=yf-261226-pqvc4x8v"
+        },
         {
           "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
           "publisher": "TIKR",
@@ -708,11 +722,6 @@
           "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html"
-        },
-        {
-          "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html"
         }
       ],
       "etfUs": [
