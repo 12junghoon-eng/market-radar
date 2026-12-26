@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.26 04:22 KST",
-  "usdKrw": 1339.17,
+  "updatedAt": "2026.12.26 09:12 KST",
+  "usdKrw": 1332.78,
   "macro": [
     {
       "label": "KOSPI",
@@ -40,9 +40,9 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,339.17원",
-      "change": "+0.22%",
-      "type": "up"
+      "value": "1,332.78원",
+      "change": "-0.27%",
+      "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 398.35,
-      "krwPrice": 533458,
+      "krwPrice": 530913,
       "changePct": -0.33
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 760.88,
-      "krwPrice": 1018948,
+      "krwPrice": 1014086,
       "changePct": -1.32
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 164.96,
-      "krwPrice": 220909,
+      "krwPrice": 219855,
       "changePct": 0.47
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 184.76,
-      "krwPrice": 247425,
+      "krwPrice": 246244,
       "changePct": -1.51
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 84.37,
-      "krwPrice": 112986,
+      "krwPrice": 112447,
       "changePct": 0.92
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 393.37,
-      "krwPrice": 526789,
+      "krwPrice": 524276,
       "changePct": -0.16
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 141.74,
-      "krwPrice": 189814,
+      "krwPrice": 188908,
       "changePct": -0.97
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.25,
-      "krwPrice": 37832,
+      "krwPrice": 37651,
       "changePct": 0.84
     }
   ],
@@ -570,6 +570,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1339.17,
       "wti": 80.53
+    },
+    {
+      "time": "12/26 09:12",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1332.78,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -637,22 +646,22 @@
       "avg1d": -0.26,
       "avg5d": 4.94,
       "summary": "바스켓 평균 1일 -0.26% · 5일 +4.94% (SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: The 3 Best Stocks to Buy Before the New Year",
+      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
       "news": [
+        {
+          "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html"
+        },
+        {
+          "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html"
+        },
         {
           "title": "The 3 Best Stocks to Buy Before the New Year",
           "publisher": "Motley Fool",
           "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/"
-        },
-        {
-          "title": "Michael Burry is buying a chip supplier to Google",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier"
-        },
-        {
-          "title": "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/buy-broadcom-at-398-why-michael-burrys-value-math-matters-more-than-todays-multiple/"
         }
       ],
       "etfUs": [
@@ -688,8 +697,13 @@
       "avg1d": 0.23,
       "avg5d": 3.5,
       "summary": "바스켓 평균 1일 +0.23% · 5일 +3.50% (QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%). 최신 관련 이슈: Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+      "catalyst": "주요 지표 흐름: QCOM(+0.47%), ARM(-1.51%), 005930.KS(+2.10%), 399720.KQ(-0.14%). 최신 관련 이슈: Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
       "news": [
+        {
+          "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/qualcomm-or-abm-industries-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261225-928v7f76"
+        },
         {
           "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
           "publisher": "Zacks",
@@ -699,11 +713,6 @@
           "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
           "publisher": "Simply Wall St.",
           "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html"
-        },
-        {
-          "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24"
         }
       ],
       "etfUs": [
