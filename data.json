@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.27 03:11 KST",
+  "updatedAt": "2026.12.27 07:01 KST",
   "usdKrw": 1332.78,
   "macro": [
     {
@@ -588,6 +588,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1332.78,
       "wti": 80.53
+    },
+    {
+      "time": "12/27 07:01",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1332.78,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -606,22 +615,22 @@
       "avg1d": 1.29,
       "avg5d": 4.03,
       "summary": "바스켓 평균 1일 +1.29% · 5일 +4.03% (ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
+      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
       "news": [
-        {
-          "title": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/real-estate/articles/robotaxis-major-real-estate-build-170006326.html"
-        },
-        {
-          "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/"
-        },
         {
           "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
           "publisher": "Washington Post",
           "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/"
+        },
+        {
+          "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv"
+        },
+        {
+          "title": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
+          "publisher": "Benzinga",
+          "url": "https://finance.yahoo.com/real-estate/articles/robotaxis-major-real-estate-build-170006326.html"
         }
       ],
       "etfUs": [
@@ -655,8 +664,13 @@
       "avg1d": -0.26,
       "avg5d": 4.94,
       "summary": "바스켓 평균 1일 -0.26% · 5일 +4.94% (SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%))",
-      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
+      "catalyst": "주요 지표 흐름: SOXX(-0.97%), AVGO(-0.33%), 000660.KS(+0.51%). 최신 관련 이슈: Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
       "news": [
+        {
+          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/"
+        },
         {
           "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
           "publisher": "Motley Fool",
@@ -666,11 +680,6 @@
           "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/opinion-semis-are-the-area-that-could-see-more-buybacks-this-year-nvidia-and-broadcom-holders-should-collect?ref=yahoofinance&tlnk=yf-261226-wc7j4496"
-        },
-        {
-          "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/26/if-anthropic-broadcom-both-worth-usd2-trillion-alphabet-stock-is-screaming-buy/"
         }
       ],
       "etfUs": [
