@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.27 07:01 KST",
+  "updatedAt": "2026.12.27 10:40 KST",
   "usdKrw": 1332.78,
   "macro": [
     {
@@ -597,6 +597,15 @@
       "nasdaq": 25190.58,
       "usdKrw": 1332.78,
       "wti": 80.53
+    },
+    {
+      "time": "12/27 10:40",
+      "kospi": 5262.06,
+      "kosdaq": 738.22,
+      "sp500": 7432.9,
+      "nasdaq": 25190.58,
+      "usdKrw": 1332.78,
+      "wti": 80.53
     }
   ],
   "sectors": [
@@ -615,22 +624,22 @@
       "avg1d": 1.29,
       "avg5d": 4.03,
       "summary": "바스켓 평균 1일 +1.29% · 5일 +4.03% (ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%))",
-      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "catalyst": "주요 지표 흐름: ROBO(+1.56%), TSLA(-0.16%), 277810.KQ(+2.48%). 최신 관련 이슈: America Got Left Behind on EV Tech",
       "news": [
         {
-          "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-          "publisher": "Washington Post",
-          "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/"
+          "title": "America Got Left Behind on EV Tech",
+          "publisher": "The Hustle",
+          "url": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr"
         },
         {
-          "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv"
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
         },
         {
-          "title": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
+          "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
           "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/real-estate/articles/robotaxis-major-real-estate-build-170006326.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html"
         }
       ],
       "etfUs": [
