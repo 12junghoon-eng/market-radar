@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026.12.30 15:10 KST",
-  "usdKrw": 1333.14,
+  "updatedAt": "2026.12.30 23:12 KST",
+  "usdKrw": 1332.68,
   "macro": [
     {
       "label": "KOSPI",
       "region": "KR",
-      "value": "5,169.43",
-      "change": "-1.32%",
+      "value": "5,165.32",
+      "change": "-1.40%",
       "type": "down"
     },
     {
       "label": "KOSDAQ",
       "region": "KR",
-      "value": "777.98",
-      "change": "+2.12%",
+      "value": "775.91",
+      "change": "+1.85%",
       "type": "up"
     },
     {
@@ -33,43 +33,43 @@
     {
       "label": "미국채 10년물",
       "region": "MACRO",
-      "value": "5.0640%",
-      "change": "+0.56%",
+      "value": "5.0740%",
+      "change": "+0.20%",
       "type": "up"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,333.14원",
-      "change": "-0.30%",
+      "value": "1,332.68원",
+      "change": "-0.33%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,576.50",
-      "change": "+0.35%",
-      "type": "up"
+      "value": "$3,553.50",
+      "change": "-0.30%",
+      "type": "down"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$41.79",
-      "change": "+1.61%",
+      "value": "$41.49",
+      "change": "+0.87%",
       "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.49",
-      "change": "+2.06%",
+      "value": "$5.55",
+      "change": "+3.17%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$78.24",
-      "change": "-0.87%",
+      "value": "$77.11",
+      "change": "-2.31%",
       "type": "down"
     }
   ],
@@ -79,27 +79,27 @@
       "name": "SK하이닉스",
       "market": "KR",
       "sector": "AI 반도체·HBM",
-      "nativePrice": 1117000.0,
-      "krwPrice": 1117000,
-      "changePct": -3.46
+      "nativePrice": 1120000.0,
+      "krwPrice": 1120000,
+      "changePct": -3.2
     },
     {
       "id": "005930.KS",
       "name": "삼성전자",
       "market": "KR",
       "sector": "AI 반도체·NPU",
-      "nativePrice": 175700.0,
-      "krwPrice": 175700,
-      "changePct": -2.98
+      "nativePrice": 175800.0,
+      "krwPrice": 175800,
+      "changePct": -2.93
     },
     {
       "id": "399720.KQ",
       "name": "가온칩스",
       "market": "KR",
       "sector": "AI 반도체·ASIC",
-      "nativePrice": 34800.0,
-      "krwPrice": 34800,
-      "changePct": -0.14
+      "nativePrice": 34750.0,
+      "krwPrice": 34750,
+      "changePct": -0.29
     },
     {
       "id": "346010.KQ",
@@ -124,36 +124,36 @@
       "name": "레인보우로보틱스",
       "market": "KR",
       "sector": "코스닥·로봇",
-      "nativePrice": 555000.0,
-      "krwPrice": 555000,
-      "changePct": 2.97
+      "nativePrice": 556000.0,
+      "krwPrice": 556000,
+      "changePct": 3.15
     },
     {
       "id": "454910.KS",
       "name": "두산로보틱스",
       "market": "KR",
       "sector": "로봇 주도주",
-      "nativePrice": 60500.0,
-      "krwPrice": 60500,
-      "changePct": 1.51
+      "nativePrice": 60300.0,
+      "krwPrice": 60300,
+      "changePct": 1.17
     },
     {
       "id": "455850.KS",
       "name": "TIGER AI반도체핵심공정",
       "market": "KR",
       "sector": "반도체 ETF",
-      "nativePrice": 17895.0,
-      "krwPrice": 17895,
-      "changePct": -1.08
+      "nativePrice": 17870.0,
+      "krwPrice": 17870,
+      "changePct": -1.22
     },
     {
       "id": "445290.KS",
       "name": "KODEX K-로봇액티브",
       "market": "KR",
       "sector": "로봇 ETF",
-      "nativePrice": 30015.0,
-      "krwPrice": 30015,
-      "changePct": 0.03
+      "nativePrice": 30005.0,
+      "krwPrice": 30005,
+      "changePct": 0.0
     },
     {
       "id": "AVGO",
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 398.09,
-      "krwPrice": 530710,
+      "krwPrice": 530527,
       "changePct": -1.49
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 712.35,
-      "krwPrice": 949662,
+      "krwPrice": 949335,
       "changePct": -4.54
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 163.09,
-      "krwPrice": 217422,
+      "krwPrice": 217347,
       "changePct": -0.8
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 179.76,
-      "krwPrice": 239645,
+      "krwPrice": 239563,
       "changePct": -3.93
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 83.14,
-      "krwPrice": 110844,
+      "krwPrice": 110806,
       "changePct": -0.52
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 384.08,
-      "krwPrice": 512032,
+      "krwPrice": 511856,
       "changePct": -0.45
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 139.98,
-      "krwPrice": 186613,
+      "krwPrice": 186549,
       "changePct": -1.84
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.77,
-      "krwPrice": 37021,
+      "krwPrice": 37009,
       "changePct": -0.72
     }
   ],
@@ -678,6 +678,15 @@
       "nasdaq": 24935.95,
       "usdKrw": 1333.14,
       "wti": 78.24
+    },
+    {
+      "time": "12/30 23:12",
+      "kospi": 5165.32,
+      "kosdaq": 775.91,
+      "sp500": 7393.38,
+      "nasdaq": 24935.95,
+      "usdKrw": 1332.68,
+      "wti": 77.11
     }
   ],
   "sectors": [
@@ -692,26 +701,26 @@
         "momentum",
         "earnings"
       ],
-      "score": 74,
-      "avg1d": 0.72,
-      "avg5d": -0.12,
-      "summary": "바스켓 평균 1일 +0.72% · 5일 -0.12% (ROBO(-0.35%), TSLA(-0.45%), 277810.KQ(+2.97%))",
-      "catalyst": "주요 지표 흐름: ROBO(-0.35%), TSLA(-0.45%), 277810.KQ(+2.97%). 최신 관련 이슈: Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "score": 75,
+      "avg1d": 0.78,
+      "avg5d": -0.06,
+      "summary": "바스켓 평균 1일 +0.78% · 5일 -0.06% (ROBO(-0.35%), TSLA(-0.45%), 277810.KQ(+3.15%))",
+      "catalyst": "주요 지표 흐름: ROBO(-0.35%), TSLA(-0.45%), 277810.KQ(+3.15%). 최신 관련 이슈: Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
       "news": [
         {
-          "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS"
+          "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html"
         },
         {
-          "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh"
+          "title": "Tesla is on the cusp of record annual sales after 2 years of declines",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
         },
         {
-          "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW"
+          "title": "Tesla Faces Potential Recall of 3.7 Million Vehicles",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/articles/tesla-faces-potential-recall-3-133936454.html"
         }
       ],
       "etfUs": [
@@ -791,25 +800,25 @@
         "earnings"
       ],
       "score": 57,
-      "avg1d": -2.26,
-      "avg5d": -4.78,
-      "summary": "바스켓 평균 1일 -2.26% · 5일 -4.78% (SOXX(-1.84%), AVGO(-1.49%), 000660.KS(-3.46%))",
-      "catalyst": "주요 지표 흐름: SOXX(-1.84%), AVGO(-1.49%), 000660.KS(-3.46%). 최신 관련 이슈: 5 Stocks I Like More Than Nvidia for 2027",
+      "avg1d": -2.18,
+      "avg5d": -4.7,
+      "summary": "바스켓 평균 1일 -2.18% · 5일 -4.70% (SOXX(-1.84%), AVGO(-1.49%), 000660.KS(-3.20%))",
+      "catalyst": "주요 지표 흐름: SOXX(-1.84%), AVGO(-1.49%), 000660.KS(-3.20%). 최신 관련 이슈: Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
       "news": [
         {
-          "title": "5 Stocks I Like More Than Nvidia for 2027",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027/"
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
         },
         {
-          "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/oracle-reportedly-seeks-16b-loan-to-buy-openais-ai-chips/cNdy8kXRafq"
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "publisher": "Proactive",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html"
         },
         {
-          "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
-          "publisher": "Investing.com",
-          "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html"
+          "title": "Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-takes-center-stage-135004774.html"
         }
       ],
       "etfUs": [
@@ -842,25 +851,25 @@
         "momentum"
       ],
       "score": 57,
-      "avg1d": -1.97,
-      "avg5d": -5.27,
-      "summary": "바스켓 평균 1일 -1.97% · 5일 -5.27% (QCOM(-0.80%), ARM(-3.93%), 005930.KS(-2.98%), 399720.KQ(-0.14%))",
-      "catalyst": "주요 지표 흐름: QCOM(-0.80%), ARM(-3.93%), 005930.KS(-2.98%), 399720.KQ(-0.14%). 최신 관련 이슈: Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+      "avg1d": -1.99,
+      "avg5d": -5.29,
+      "summary": "바스켓 평균 1일 -1.99% · 5일 -5.29% (QCOM(-0.80%), ARM(-3.93%), 005930.KS(-2.93%), 399720.KQ(-0.29%))",
+      "catalyst": "주요 지표 흐름: QCOM(-0.80%), ARM(-3.93%), 005930.KS(-2.93%), 399720.KQ(-0.29%). 최신 관련 이슈: Your Qualcomm Stock Is Cheaper, Not Safer",
       "news": [
+        {
+          "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/qcom/articles/640159/your-qualcomm-stock-is-cheaper-not-safer/2026-12-30"
+        },
+        {
+          "title": "Qualcomm Stock Has a $5 Billion AI Goal to Offset Weaker Phones",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-5-billion-ai-112444700.html"
+        },
         {
           "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
           "publisher": "Barchart",
           "url": "https://www.barchart.com/story/news/9469422/dear-qualcomm-stock-fans-mark-your-calendars-for-january-1"
-        },
-        {
-          "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/qcom/articles/639699/falling-operating-profit-explains-qualcomm-stock-s-discount/2026-12-29"
-        },
-        {
-          "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8"
         }
       ],
       "etfUs": [
