@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.31 10:45 KST",
-  "usdKrw": 1333.24,
+  "updatedAt": "2026.12.31 15:09 KST",
+  "usdKrw": 1326.33,
   "macro": [
     {
       "label": "KOSPI",
@@ -13,7 +13,7 @@
       "label": "KOSDAQ",
       "region": "KR",
       "value": "775.91",
-      "change": "+5.18%",
+      "change": "+1.85%",
       "type": "up"
     },
     {
@@ -40,37 +40,37 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,333.24원",
-      "change": "+0.20%",
-      "type": "up"
+      "value": "1,326.33원",
+      "change": "-0.32%",
+      "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,521.60",
-      "change": "-1.20%",
-      "type": "down"
+      "value": "$3,588.00",
+      "change": "+1.54%",
+      "type": "up"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$40.34",
-      "change": "-1.93%",
-      "type": "down"
+      "value": "$42.35",
+      "change": "+5.17%",
+      "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$5.49",
-      "change": "+2.05%",
+      "value": "$6.42",
+      "change": "+18.23%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$77.74",
-      "change": "-1.51%",
-      "type": "down"
+      "value": "$79.19",
+      "change": "+3.71%",
+      "type": "up"
     }
   ],
   "quotes": [
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 393.41,
-      "krwPrice": 524510,
+      "krwPrice": 521791,
       "changePct": -1.15
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 697.68,
-      "krwPrice": 930175,
+      "krwPrice": 925354,
       "changePct": -2.06
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 160.34,
-      "krwPrice": 213772,
+      "krwPrice": 212664,
       "changePct": -1.68
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 175.29,
-      "krwPrice": 233704,
+      "krwPrice": 232492,
       "changePct": -2.5
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 84.46,
-      "krwPrice": 112605,
+      "krwPrice": 112022,
       "changePct": 1.59
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 387.41,
-      "krwPrice": 516511,
+      "krwPrice": 513833,
       "changePct": 0.83
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 137.75,
-      "krwPrice": 183654,
+      "krwPrice": 182702,
       "changePct": -1.59
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.1,
-      "krwPrice": 37464,
+      "krwPrice": 37270,
       "changePct": 1.19
     }
   ],
@@ -705,6 +705,15 @@
       "nasdaq": 24727.47,
       "usdKrw": 1333.24,
       "wti": 77.74
+    },
+    {
+      "time": "12/31 15:09",
+      "kospi": 5165.32,
+      "kosdaq": 775.91,
+      "sp500": 7331.52,
+      "nasdaq": 24727.47,
+      "usdKrw": 1326.33,
+      "wti": 79.19
     }
   ],
   "sectors": [
@@ -785,9 +794,9 @@
           "url": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html"
         },
         {
-          "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html"
+          "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+          "publisher": "TheStreet",
+          "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem"
         }
       ],
       "etfUs": [
