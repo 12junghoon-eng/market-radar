@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026.12.31 15:09 KST",
-  "usdKrw": 1326.33,
+  "updatedAt": "2026.12.31 23:24 KST",
+  "usdKrw": 1327.68,
   "macro": [
     {
       "label": "KOSPI",
@@ -33,43 +33,43 @@
     {
       "label": "미국채 10년물",
       "region": "MACRO",
-      "value": "5.0560%",
-      "change": "-0.16%",
-      "type": "down"
+      "value": "5.1500%",
+      "change": "+1.86%",
+      "type": "up"
     },
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,326.33원",
-      "change": "-0.32%",
+      "value": "1,327.68원",
+      "change": "-0.22%",
       "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,588.00",
-      "change": "+1.54%",
+      "value": "$3,583.60",
+      "change": "+1.41%",
       "type": "up"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.35",
-      "change": "+5.17%",
+      "value": "$42.81",
+      "change": "+6.31%",
       "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$6.42",
-      "change": "+18.23%",
+      "value": "$6.00",
+      "change": "+10.53%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$79.19",
-      "change": "+3.71%",
+      "value": "$80.39",
+      "change": "+5.28%",
       "type": "up"
     }
   ],
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 393.41,
-      "krwPrice": 521791,
+      "krwPrice": 522323,
       "changePct": -1.15
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 697.68,
-      "krwPrice": 925354,
+      "krwPrice": 926296,
       "changePct": -2.06
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 160.34,
-      "krwPrice": 212664,
+      "krwPrice": 212880,
       "changePct": -1.68
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 175.29,
-      "krwPrice": 232492,
+      "krwPrice": 232729,
       "changePct": -2.5
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 84.46,
-      "krwPrice": 112022,
+      "krwPrice": 112136,
       "changePct": 1.59
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 387.41,
-      "krwPrice": 513833,
+      "krwPrice": 514357,
       "changePct": 0.83
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 137.75,
-      "krwPrice": 182702,
+      "krwPrice": 182888,
       "changePct": -1.59
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 28.1,
-      "krwPrice": 37270,
+      "krwPrice": 37308,
       "changePct": 1.19
     }
   ],
@@ -714,6 +714,15 @@
       "nasdaq": 24727.47,
       "usdKrw": 1326.33,
       "wti": 79.19
+    },
+    {
+      "time": "12/31 23:24",
+      "kospi": 5165.32,
+      "kosdaq": 775.91,
+      "sp500": 7331.52,
+      "nasdaq": 24727.47,
+      "usdKrw": 1327.68,
+      "wti": 80.39
     }
   ],
   "sectors": [
@@ -781,22 +790,22 @@
       "avg1d": 0.98,
       "avg5d": -0.61,
       "summary": "바스켓 평균 1일 +0.98% · 5일 -0.61% (ROBO(-1.04%), TSLA(+0.83%), 277810.KQ(+3.15%))",
-      "catalyst": "주요 지표 흐름: ROBO(-1.04%), TSLA(+0.83%), 277810.KQ(+3.15%). 최신 관련 이슈: Tesla is headed for its biggest annual stock decline since 2022",
+      "catalyst": "주요 지표 흐름: ROBO(-1.04%), TSLA(+0.83%), 277810.KQ(+3.15%). 최신 관련 이슈: Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
       "news": [
         {
-          "title": "Tesla is headed for its biggest annual stock decline since 2022",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html"
+          "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html"
         },
         {
-          "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html"
+          "title": "Which Magnificent Seven Stock Should You Own In 2027?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31"
         },
         {
-          "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem"
+          "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html"
         }
       ],
       "etfUs": [
@@ -830,22 +839,22 @@
       "avg1d": -1.85,
       "avg5d": -5.96,
       "summary": "바스켓 평균 1일 -1.85% · 5일 -5.96% (QCOM(-1.68%), ARM(-2.50%), 005930.KS(-2.93%), 399720.KQ(-0.29%))",
-      "catalyst": "주요 지표 흐름: QCOM(-1.68%), ARM(-2.50%), 005930.KS(-2.93%), 399720.KQ(-0.29%). 최신 관련 이슈: Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
+      "catalyst": "주요 지표 흐름: QCOM(-1.68%), ARM(-2.50%), 005930.KS(-2.93%), 399720.KQ(-0.29%). 최신 관련 이슈: Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
       "news": [
         {
-          "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-suffers-larger-drop-214502742.html"
-        },
-        {
-          "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
+          "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-p7qjrxjq"
+          "url": "https://www.tikr.com/blog/qualcomm-vs-ingredion-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261231-gmfg4ppg"
         },
         {
-          "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/"
+          "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31"
+        },
+        {
+          "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html"
         }
       ],
       "etfUs": [
@@ -881,22 +890,22 @@
       "avg1d": -1.98,
       "avg5d": -6.13,
       "summary": "바스켓 평균 1일 -1.98% · 5일 -6.13% (SOXX(-1.59%), AVGO(-1.15%), 000660.KS(-3.20%))",
-      "catalyst": "주요 지표 흐름: SOXX(-1.59%), AVGO(-1.15%), 000660.KS(-3.20%). 최신 관련 이슈: Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+      "catalyst": "주요 지표 흐름: SOXX(-1.59%), AVGO(-1.15%), 000660.KS(-3.20%). 최신 관련 이슈: Server Supply, Not PCs, Could Lift Intel Stock",
       "news": [
         {
-          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
+          "title": "Server Supply, Not PCs, Could Lift Intel Stock",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/intc/articles/640708/server-supply-not-pcs-could-lift-intel-stock/2026-12-31"
         },
         {
-          "title": "OpenAI's chip bet could change its IPO story",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html"
+          "title": "One Mystery Customer Accounts for 68% of What Broadcom Is Owed",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/31/one-mystery-customer-accounts-for-68-of-what-broadcom-is-owed/"
         },
         {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html"
+          "title": "Broadcom Will Lend Oracle Up to $15.7 Billion at 5.5% for Its Own Chips. That’s a Hidden Chip Discount",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/broadcom-will-lend-oracle-up-to-15-7-billion-at-5-5-for-its-own-chips-thats-a-hidden-chip-discount?ref=yahoofinance&tlnk=yf-261231-57pxq92v"
         }
       ],
       "etfUs": [
