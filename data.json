@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027.01.01 15:44 KST",
+  "updatedAt": "2027.01.02 00:46 KST",
   "usdKrw": 1326.8,
   "macro": [
     {
@@ -750,6 +750,15 @@
       "nasdaq": 24499.64,
       "usdKrw": 1326.8,
       "wti": 80.87
+    },
+    {
+      "time": "01/02 00:46",
+      "kospi": 5165.32,
+      "kosdaq": 775.91,
+      "sp500": 7266.93,
+      "nasdaq": 24499.64,
+      "usdKrw": 1326.8,
+      "wti": 80.87
     }
   ],
   "sectors": [
@@ -768,22 +777,22 @@
       "avg1d": 1.1,
       "avg5d": -0.02,
       "summary": "바스켓 평균 1일 +1.10% · 5일 -0.02% (ROBO(-0.42%), TSLA(+0.58%), 277810.KQ(+3.15%))",
-      "catalyst": "주요 지표 흐름: ROBO(-0.42%), TSLA(+0.58%), 277810.KQ(+3.15%). 최신 관련 이슈: Tesla stock suffers second-worst annual decline of all time",
+      "catalyst": "주요 지표 흐름: ROBO(-0.42%), TSLA(+0.58%), 277810.KQ(+3.15%). 최신 관련 이슈: Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "news": [
         {
-          "title": "Tesla stock suffers second-worst annual decline of all time",
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
           "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
         },
         {
-          "title": "Tesla debuts Optimus V3 in action",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html"
-        },
-        {
-          "title": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
+          "title": "8 bold AI predictions for 2027",
           "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html"
+          "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
+        },
+        {
+          "title": "Retiring From Tesla? Your Stock Becomes Your Paycheck",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/tsla/articles/640895/leaving-tesla-s-payroll-1-million-became-853-000-in-a-year/2026-12-31"
         }
       ],
       "etfUs": [
@@ -866,8 +875,13 @@
       "avg1d": -1.68,
       "avg5d": -5.07,
       "summary": "바스켓 평균 1일 -1.68% · 5일 -5.07% (QCOM(-1.30%), ARM(-2.18%), 005930.KS(-2.93%), 399720.KQ(-0.29%))",
-      "catalyst": "주요 지표 흐름: QCOM(-1.30%), ARM(-2.18%), 005930.KS(-2.93%), 399720.KQ(-0.29%). 최신 관련 이슈: Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+      "catalyst": "주요 지표 흐름: QCOM(-1.30%), ARM(-2.18%), 005930.KS(-2.93%), 399720.KQ(-0.29%). 최신 관련 이슈: Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk?",
       "news": [
+        {
+          "title": "Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stay-cheap-cash-150732325.html"
+        },
         {
           "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
           "publisher": "TIKR",
@@ -877,11 +891,6 @@
           "title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
           "publisher": "BeInCrypto",
           "url": "https://beincrypto.com/moderna-stock-best-sp-500-winner/?utm_source=yahoo&utm_medium=syndication"
-        },
-        {
-          "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/"
         }
       ],
       "etfUs": [
@@ -917,22 +926,22 @@
       "avg1d": -2.19,
       "avg5d": -4.77,
       "summary": "바스켓 평균 1일 -2.19% · 5일 -4.77% (SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%))",
-      "catalyst": "주요 지표 흐름: SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%). 최신 관련 이슈: Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+      "catalyst": "주요 지표 흐름: SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%). 최신 관련 이슈: Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
       "news": [
         {
-          "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html"
+          "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/"
         },
         {
-          "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw"
-        },
-        {
-          "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+          "title": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing",
           "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html"
+        },
+        {
+          "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31"
         }
       ],
       "etfUs": [
