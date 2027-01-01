@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027.01.01 10:56 KST",
-  "usdKrw": 1333.61,
+  "updatedAt": "2027.01.01 15:44 KST",
+  "usdKrw": 1326.8,
   "macro": [
     {
       "label": "KOSPI",
@@ -40,36 +40,36 @@
     {
       "label": "원/달러 환율",
       "region": "FX",
-      "value": "1,333.61원",
-      "change": "+0.23%",
-      "type": "up"
+      "value": "1,326.80원",
+      "change": "-0.51%",
+      "type": "down"
     },
     {
       "label": "국제 금 (Gold)",
       "region": "CMDTY",
-      "value": "$3,588.90",
-      "change": "+1.56%",
+      "value": "$3,596.70",
+      "change": "+1.79%",
       "type": "up"
     },
     {
       "label": "국제 은 (Silver)",
       "region": "CMDTY",
-      "value": "$42.54",
-      "change": "+5.63%",
+      "value": "$42.44",
+      "change": "+5.38%",
       "type": "up"
     },
     {
       "label": "구리 (Copper)",
       "region": "CMDTY",
-      "value": "$6.03",
-      "change": "+10.92%",
+      "value": "$5.98",
+      "change": "+10.11%",
       "type": "up"
     },
     {
       "label": "WTI 원유",
       "region": "CMDTY",
-      "value": "$80.64",
-      "change": "+5.61%",
+      "value": "$80.87",
+      "change": "+5.91%",
       "type": "up"
     }
   ],
@@ -161,7 +161,7 @@
       "market": "US",
       "sector": "AI 반도체·ASIC",
       "nativePrice": 386.71,
-      "krwPrice": 515720,
+      "krwPrice": 513087,
       "changePct": -1.77
     },
     {
@@ -170,7 +170,7 @@
       "market": "US",
       "sector": "AI 메모리·HBM",
       "nativePrice": 680.21,
-      "krwPrice": 907135,
+      "krwPrice": 902503,
       "changePct": -2.58
     },
     {
@@ -179,7 +179,7 @@
       "market": "US",
       "sector": "온디바이스 AI",
       "nativePrice": 158.29,
-      "krwPrice": 211097,
+      "krwPrice": 210019,
       "changePct": -1.3
     },
     {
@@ -188,7 +188,7 @@
       "market": "US",
       "sector": "AI 칩 설계",
       "nativePrice": 171.57,
-      "krwPrice": 228807,
+      "krwPrice": 227639,
       "changePct": -2.18
     },
     {
@@ -197,7 +197,7 @@
       "market": "US",
       "sector": "항공·유가 수혜",
       "nativePrice": 81.68,
-      "krwPrice": 108929,
+      "krwPrice": 108373,
       "changePct": -3.3
     },
     {
@@ -206,7 +206,7 @@
       "market": "US",
       "sector": "로봇·자율주행",
       "nativePrice": 389.78,
-      "krwPrice": 519814,
+      "krwPrice": 517160,
       "changePct": 0.58
     },
     {
@@ -215,7 +215,7 @@
       "market": "US",
       "sector": "반도체 ETF",
       "nativePrice": 135.62,
-      "krwPrice": 180864,
+      "krwPrice": 179941,
       "changePct": -1.6
     },
     {
@@ -224,7 +224,7 @@
       "market": "US",
       "sector": "항공 ETF",
       "nativePrice": 27.1,
-      "krwPrice": 36141,
+      "krwPrice": 35956,
       "changePct": -3.56
     }
   ],
@@ -741,6 +741,15 @@
       "nasdaq": 24499.64,
       "usdKrw": 1333.61,
       "wti": 80.64
+    },
+    {
+      "time": "01/01 15:44",
+      "kospi": 5165.32,
+      "kosdaq": 775.91,
+      "sp500": 7266.93,
+      "nasdaq": 24499.64,
+      "usdKrw": 1326.8,
+      "wti": 80.87
     }
   ],
   "sectors": [
@@ -908,8 +917,13 @@
       "avg1d": -2.19,
       "avg5d": -4.77,
       "summary": "바스켓 평균 1일 -2.19% · 5일 -4.77% (SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%))",
-      "catalyst": "주요 지표 흐름: SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%). 최신 관련 이슈: Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+      "catalyst": "주요 지표 흐름: SOXX(-1.60%), AVGO(-1.77%), 000660.KS(-3.20%). 최신 관련 이슈: Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
       "news": [
+        {
+          "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+          "publisher": "Benzinga",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html"
+        },
         {
           "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
           "publisher": "TIKR",
@@ -919,11 +933,6 @@
           "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
           "publisher": "Simply Wall St.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html"
-        },
-        {
-          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
         }
       ],
       "etfUs": [
